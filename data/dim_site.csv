@@ -1,0 +1,4 @@
+site_id,site_name,site_type,floor_area_m2,cell_width_m,cell_height_m,lighting_lux,location
+site_warehouse_a,Warehouse Zone A,warehouse,144,12,12,350,"Building 1, Floor 1"
+site_staging_b,Staging Zone B,staging,64,8,8,280,"Building 2, Floor 1"
+site_lab_c,Lab Zone C,lab,36,6,6,500,"Building 3, Floor 1"

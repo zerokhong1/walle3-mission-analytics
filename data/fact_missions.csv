@@ -1,0 +1,501 @@
+mission_id,robot_id,site_id,operator_id,start_ts,end_ts,duration_s,outcome,failure_reason,target_description,target_type,command_language,retry_count,total_states,inference_count,safety_event_count,shift
+msn_18cdd64f,robot_02,site_warehouse_a,op_02,2025-10-01T13:47:00.000Z,2025-10-01T13:48:43.000Z,103.3,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,1,afternoon
+msn_161682f6,robot_02,site_lab_c,op_03,2025-10-01T19:05:00.000Z,2025-10-01T19:06:47.000Z,107.7,COMPLETED,,Go to the grey tote,tote,en,0,6,2,1,afternoon
+msn_787759c1,robot_01,site_lab_c,op_04,2025-10-02T21:14:00.000Z,2025-10-02T21:16:27.000Z,147.6,COMPLETED,,Đến chỗ khay màu xám,tote,vi,3,9,5,0,night
+msn_2778bd18,robot_01,site_lab_c,op_05,2025-10-02T23:32:00.000Z,2025-10-02T23:33:49.000Z,109.8,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,night
+msn_123a99e9,robot_02,site_lab_c,op_05,2025-10-03T15:16:00.000Z,2025-10-03T15:17:27.000Z,87.5,COMPLETED,,Find the barrel in corner,barrel,en,0,6,2,0,afternoon
+msn_2d4bb641,robot_02,site_lab_c,op_01,2025-10-03T20:15:00.000Z,2025-10-03T20:17:03.000Z,123.4,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,afternoon
+msn_8fb073d2,robot_01,site_warehouse_a,op_04,2025-10-04T06:05:00.000Z,2025-10-04T06:05:15.000Z,15.3,ABORTED,VLM_NO_RECOGNITION,Tìm khay nhựa ở góc phải,tote,vi,0,4,1,0,morning
+msn_649dd53e,robot_02,site_staging_b,op_02,2025-10-04T06:37:00.000Z,2025-10-04T06:37:39.000Z,39.4,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,1,7,3,0,morning
+msn_d5d4c2b6,robot_02,site_lab_c,op_03,2025-10-05T17:08:00.000Z,2025-10-05T17:09:32.000Z,92.5,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,afternoon
+msn_b60cf11b,robot_02,site_warehouse_a,op_03,2025-10-05T17:32:00.000Z,2025-10-05T17:33:14.000Z,74.0,COMPLETED,,Tìm thùng phi màu xanh,barrel,vi,1,7,3,0,afternoon
+msn_8c3e4b9b,robot_01,site_lab_c,op_02,2025-10-06T23:59:00.000Z,2025-10-06T23:59:59.000Z,59.8,FAILED,TIMEOUT,Tìm thùng phi màu xanh,barrel,vi,0,4,1,0,night
+msn_0cb0c029,robot_02,site_warehouse_a,op_05,2025-10-06T09:25:00.000Z,2025-10-06T09:27:24.000Z,144.8,COMPLETED,,Go to the orange box,box,en,0,6,2,0,morning
+msn_deba6381,robot_02,site_warehouse_a,op_04,2025-10-07T16:23:00.000Z,2025-10-07T16:24:26.000Z,86.5,COMPLETED,,Go to the grey tote,tote,en,0,6,2,0,afternoon
+msn_3dd204e0,robot_02,site_lab_c,op_05,2025-10-07T16:32:00.000Z,2025-10-07T16:33:52.000Z,112.1,COMPLETED,,Find the barrel in corner,barrel,en,3,9,5,0,afternoon
+msn_e75a8ec3,robot_02,site_lab_c,op_05,2025-10-09T04:39:00.000Z,2025-10-09T04:39:48.000Z,48.4,FAILED,VLM_NO_RECOGNITION,Tìm khay nhựa ở góc phải,tote,vi,0,4,1,0,night
+msn_d37b31cb,robot_02,site_staging_b,op_04,2025-10-08T12:26:00.000Z,2025-10-08T12:28:22.000Z,142.7,FAILED,TIMEOUT,Tìm khay nhựa ở góc phải,tote,vi,0,4,1,3,morning
+msn_c0fdeda4,robot_02,site_warehouse_a,op_01,2025-10-09T13:16:00.000Z,2025-10-09T13:18:07.000Z,127.3,FAILED,TIMEOUT,Go to the grey tote,tote,en,0,4,1,0,afternoon
+msn_d4438829,robot_02,site_staging_b,op_01,2025-10-09T16:08:00.000Z,2025-10-09T16:09:32.000Z,92.9,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,0,6,2,0,afternoon
+msn_5cb3188b,robot_02,site_staging_b,op_04,2025-10-10T21:22:00.000Z,2025-10-10T21:23:15.000Z,75.7,COMPLETED,,Go to the orange box,box,en,0,6,2,0,night
+msn_f6ea508c,robot_02,site_staging_b,op_05,2025-10-10T13:15:00.000Z,2025-10-10T13:16:44.000Z,104.5,COMPLETED,,Go to the grey tote,tote,en,2,8,4,0,morning
+msn_e98bdefc,robot_01,site_staging_b,op_05,2025-10-11T15:12:00.000Z,2025-10-11T15:15:07.000Z,187.2,TIMEOUT,VLM_NO_RECOGNITION,Go to the orange box,box,en,0,4,1,0,afternoon
+msn_dcc48c34,robot_02,site_warehouse_a,op_05,2025-10-11T06:16:00.000Z,2025-10-11T06:16:58.000Z,58.3,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,1,morning
+msn_14940566,robot_01,site_warehouse_a,op_02,2025-10-12T08:35:00.000Z,2025-10-12T08:36:39.000Z,99.1,COMPLETED,,Find the plastic tote,tote,en,0,6,2,0,morning
+msn_ab72633f,robot_02,site_lab_c,op_03,2025-10-12T10:44:00.000Z,2025-10-12T10:45:54.000Z,114.7,COMPLETED,,Find the plastic tote,tote,en,0,6,2,0,morning
+msn_2f50a3c9,robot_02,site_warehouse_a,op_05,2025-10-13T20:05:00.000Z,2025-10-13T20:05:53.000Z,53.9,FAILED,TIMEOUT,Đi đến thùng màu cam,box,vi,0,4,1,0,afternoon
+msn_c80b4453,robot_02,site_staging_b,op_05,2025-10-13T20:40:00.000Z,2025-10-13T20:40:31.000Z,31.4,FAILED,TIMEOUT,Tìm thùng các-tông bên trái,box,vi,0,4,1,0,afternoon
+msn_2d62294b,robot_02,site_warehouse_a,op_02,2025-10-15T01:32:00.000Z,2025-10-15T01:33:07.000Z,67.9,COMPLETED,,Find the plastic tote,tote,en,0,6,2,0,night
+msn_662b1185,robot_02,site_lab_c,op_04,2025-10-14T20:59:00.000Z,2025-10-14T21:00:35.000Z,95.0,COMPLETED,,Tìm thùng phi màu xanh,barrel,vi,2,8,4,3,afternoon
+msn_c73841fe,robot_02,site_lab_c,op_02,2025-10-15T13:02:00.000Z,2025-10-15T13:03:35.000Z,95.1,COMPLETED,,Go to the orange box,box,en,0,6,2,0,afternoon
+msn_4051e0e6,robot_02,site_warehouse_a,op_03,2025-10-15T19:44:00.000Z,2025-10-15T19:45:03.000Z,63.5,FAILED,STUCK_UNRECOVERED,Find the cardboard box near the wall,box,en,0,4,1,0,afternoon
+msn_1058ee53,robot_02,site_warehouse_a,op_02,2025-10-16T16:38:00.000Z,2025-10-16T16:38:30.000Z,30,COMPLETED,,Go to the orange box,box,en,0,6,2,0,afternoon
+msn_8a1cc233,robot_02,site_lab_c,op_04,2025-10-17T01:58:00.000Z,2025-10-17T01:59:23.000Z,83.1,COMPLETED,,Go to the orange box,box,en,0,6,2,0,night
+msn_ab69c474,robot_01,site_staging_b,op_01,2025-10-17T16:41:00.000Z,2025-10-17T16:41:20.000Z,20.0,FAILED,VLM_NO_RECOGNITION,Go to the grey tote,tote,en,0,4,1,0,afternoon
+msn_529f4a30,robot_02,site_lab_c,op_03,2025-10-17T13:39:00.000Z,2025-10-17T13:39:30.000Z,30,COMPLETED,,Go to the orange box,box,en,0,6,2,0,morning
+msn_08c2096c,robot_01,site_staging_b,op_05,2025-10-18T09:04:00.000Z,2025-10-18T09:06:10.000Z,130.1,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,1,7,3,0,morning
+msn_c34e6972,robot_01,site_warehouse_a,op_01,2025-10-18T20:41:00.000Z,2025-10-18T20:42:32.000Z,92.4,COMPLETED,,Find the plastic tote,tote,en,3,9,5,0,afternoon
+msn_0ef2220b,robot_01,site_staging_b,op_01,2025-10-19T08:35:00.000Z,2025-10-19T08:37:22.000Z,142.1,FAILED,OPERATOR_CANCEL,Go to the grey tote,tote,en,0,4,1,0,morning
+msn_6d3a2801,robot_01,site_staging_b,op_02,2025-10-19T19:54:00.000Z,2025-10-19T19:55:27.000Z,87.1,COMPLETED,,Go to the grey tote,tote,en,0,6,2,0,afternoon
+msn_1884b5ac,robot_01,site_warehouse_a,op_05,2025-10-20T06:43:00.000Z,2025-10-20T06:43:46.000Z,46.3,COMPLETED,,Find the plastic tote,tote,en,0,6,2,0,morning
+msn_4c034c00,robot_02,site_staging_b,op_05,2025-10-20T15:08:00.000Z,2025-10-20T15:09:39.000Z,99.3,COMPLETED,,Go to the orange box,box,en,1,7,3,0,afternoon
+msn_820dc8d4,robot_02,site_warehouse_a,op_01,2025-10-21T16:57:00.000Z,2025-10-21T16:57:41.000Z,41.6,FAILED,VLM_NO_RECOGNITION,Find the barrel in corner,barrel,en,0,4,1,0,afternoon
+msn_8dd8528d,robot_01,site_warehouse_a,op_04,2025-10-21T15:28:00.000Z,2025-10-21T15:29:54.000Z,114.1,COMPLETED,,Go to the grey tote,tote,en,0,6,2,2,afternoon
+msn_2b840735,robot_02,site_lab_c,op_04,2025-10-22T15:23:00.000Z,2025-10-22T15:25:11.000Z,131.4,COMPLETED,,Go to the orange box,box,en,2,8,4,3,afternoon
+msn_7e4ddfc8,robot_02,site_warehouse_a,op_02,2025-10-22T23:46:00.000Z,2025-10-22T23:48:00.000Z,120.8,FAILED,TIMEOUT,Tìm thùng các-tông bên trái,box,vi,0,4,1,0,night
+msn_4d114a20,robot_01,site_lab_c,op_03,2025-10-24T00:51:00.000Z,2025-10-24T00:53:09.000Z,129.2,FAILED,VLM_NO_RECOGNITION,Find the cardboard box near the wall,box,en,0,4,1,0,night
+msn_95898fbc,robot_02,site_lab_c,op_02,2025-10-23T11:15:00.000Z,2025-10-23T11:17:07.000Z,127.5,COMPLETED,,Đi đến thùng màu cam,box,vi,3,9,5,0,morning
+msn_03341980,robot_01,site_warehouse_a,op_01,2025-10-24T22:33:00.000Z,2025-10-24T22:35:01.000Z,121.5,FAILED,VLM_NO_RECOGNITION,Find the plastic tote,tote,en,0,4,1,0,night
+msn_cb76e45b,robot_02,site_warehouse_a,op_04,2025-10-24T22:45:00.000Z,2025-10-24T22:46:08.000Z,68.8,FAILED,VLM_NO_RECOGNITION,Tìm thùng các-tông bên trái,box,vi,0,4,1,0,night
+msn_a888411b,robot_01,site_staging_b,op_05,2025-10-26T03:21:00.000Z,2025-10-26T03:24:12.000Z,192.0,TIMEOUT,VLM_NO_RECOGNITION,Go to the grey tote,tote,en,0,4,1,0,night
+msn_c235f312,robot_01,site_warehouse_a,op_04,2025-10-25T19:17:00.000Z,2025-10-25T19:18:33.000Z,94.0,COMPLETED,,Go to the grey tote,tote,en,3,9,5,0,afternoon
+msn_f497acad,robot_02,site_staging_b,op_03,2025-10-26T18:42:00.000Z,2025-10-26T18:45:18.000Z,198.5,TIMEOUT,TIMEOUT,Go to the grey tote,tote,en,0,4,1,0,afternoon
+msn_d0308bf9,robot_02,site_staging_b,op_04,2025-10-26T10:25:00.000Z,2025-10-26T10:26:39.000Z,99.8,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,morning
+msn_61e4ae91,robot_01,site_warehouse_a,op_05,2025-10-28T01:54:00.000Z,2025-10-28T01:55:22.000Z,82.7,COMPLETED,,Go to the grey tote,tote,en,0,6,2,0,night
+msn_d7093777,robot_02,site_staging_b,op_02,2025-10-27T17:41:00.000Z,2025-10-27T17:41:55.000Z,55.1,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,afternoon
+msn_3f37f863,robot_02,site_warehouse_a,op_05,2025-10-28T10:24:00.000Z,2025-10-28T10:24:40.000Z,40.6,ABORTED,TIMEOUT,Đến pallet gỗ phía trước,pallet,vi,0,4,1,0,morning
+msn_ebfb953f,robot_01,site_lab_c,op_02,2025-10-29T04:18:00.000Z,2025-10-29T04:21:08.000Z,188.0,TIMEOUT,VLM_NO_RECOGNITION,Go to the grey tote,tote,en,0,4,1,0,night
+msn_71864fa7,robot_01,site_warehouse_a,op_05,2025-10-30T02:48:00.000Z,2025-10-30T02:49:50.000Z,110.4,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,0,night
+msn_a2ca5858,robot_01,site_staging_b,op_05,2025-10-29T17:50:00.000Z,2025-10-29T17:51:21.000Z,81.8,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,afternoon
+msn_a29eedcc,robot_02,site_lab_c,op_03,2025-10-30T16:35:00.000Z,2025-10-30T16:37:02.000Z,122.7,COMPLETED,,Find the plastic tote,tote,en,2,8,4,0,afternoon
+msn_d2e57fdf,robot_02,site_lab_c,op_01,2025-10-30T16:52:00.000Z,2025-10-30T16:54:17.000Z,137.1,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,0,6,2,0,afternoon
+msn_eb6ef752,robot_01,site_lab_c,op_02,2025-11-01T02:18:00.000Z,2025-11-01T02:19:22.000Z,82.9,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,night
+msn_f65141f3,robot_02,site_warehouse_a,op_02,2025-10-31T23:54:00.000Z,2025-10-31T23:55:23.000Z,83.0,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,night
+msn_a68ab10d,robot_02,site_lab_c,op_02,2025-11-01T13:48:00.000Z,2025-11-01T13:49:20.000Z,80.9,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,morning
+msn_1d4c34b9,robot_01,site_staging_b,op_05,2025-11-01T16:48:00.000Z,2025-11-01T16:50:12.000Z,132.1,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,0,afternoon
+msn_7eb3a331,robot_02,site_staging_b,op_01,2025-11-02T20:43:00.000Z,2025-11-02T20:44:26.000Z,86.5,COMPLETED,,Đi đến thùng màu cam,box,vi,1,7,3,0,afternoon
+msn_02f68fdd,robot_01,site_staging_b,op_02,2025-11-02T16:53:00.000Z,2025-11-02T16:54:24.000Z,84.0,COMPLETED,,Go to the blue barrel,barrel,en,0,6,2,0,afternoon
+msn_c2439b76,robot_02,site_warehouse_a,op_05,2025-11-03T06:25:00.000Z,2025-11-03T06:26:54.000Z,114.4,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,morning
+msn_bc119441,robot_02,site_staging_b,op_02,2025-11-04T03:50:00.000Z,2025-11-04T03:51:13.000Z,73.3,COMPLETED,,Go to the grey tote,tote,en,0,6,2,0,night
+msn_c38ec321,robot_01,site_warehouse_a,op_01,2025-11-04T06:55:00.000Z,2025-11-04T06:56:37.000Z,97.9,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,morning
+msn_61aa65f1,robot_02,site_staging_b,op_02,2025-11-05T04:06:00.000Z,2025-11-05T04:08:04.000Z,124.7,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,night
+msn_7bdd87c8,robot_02,site_warehouse_a,op_01,2025-11-05T20:10:00.000Z,2025-11-05T20:12:39.000Z,159.5,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,afternoon
+msn_07e5b12d,robot_02,site_staging_b,op_02,2025-11-05T13:01:00.000Z,2025-11-05T13:01:28.000Z,28.0,ABORTED,VLM_NO_RECOGNITION,Find the cardboard box near the wall,box,en,0,4,1,0,afternoon
+msn_47aea621,robot_02,site_warehouse_a,op_03,2025-11-06T06:05:00.000Z,2025-11-06T06:06:26.000Z,86.1,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,2,morning
+msn_d13b0a1b,robot_01,site_lab_c,op_03,2025-11-06T19:48:00.000Z,2025-11-06T19:49:43.000Z,103.2,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,0,afternoon
+msn_14ada265,robot_02,site_warehouse_a,op_01,2025-11-07T07:05:00.000Z,2025-11-07T07:07:08.000Z,128.2,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,morning
+msn_a2a67f56,robot_01,site_staging_b,op_04,2025-11-07T07:46:00.000Z,2025-11-07T07:47:31.000Z,91.4,COMPLETED,,Find the cardboard box near the wall,box,en,1,7,3,0,morning
+msn_e97520c1,robot_02,site_warehouse_a,op_03,2025-11-08T15:25:00.000Z,2025-11-08T15:28:05.000Z,185.6,TIMEOUT,VLM_NO_RECOGNITION,Find the plastic tote,tote,en,0,4,1,0,afternoon
+msn_1d7c7094,robot_02,site_warehouse_a,op_01,2025-11-08T19:43:00.000Z,2025-11-08T19:44:12.000Z,72.6,COMPLETED,,Go to the orange box,box,en,0,6,2,0,afternoon
+msn_528cdf45,robot_02,site_lab_c,op_05,2025-11-09T06:36:00.000Z,2025-11-09T06:37:50.000Z,110.2,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,morning
+msn_c0a5e441,robot_01,site_warehouse_a,op_01,2025-11-09T18:30:00.000Z,2025-11-09T18:30:54.000Z,54.5,COMPLETED,,Go to the grey tote,tote,en,3,9,5,2,afternoon
+msn_c1cd381d,robot_01,site_warehouse_a,op_02,2025-11-10T09:19:00.000Z,2025-11-10T09:20:51.000Z,111.8,COMPLETED,,Find the plastic tote,tote,en,3,9,5,0,morning
+msn_34017266,robot_01,site_lab_c,op_03,2025-11-10T13:34:00.000Z,2025-11-10T13:36:05.000Z,125.8,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,morning
+msn_44e89715,robot_02,site_warehouse_a,op_02,2025-11-11T15:20:00.000Z,2025-11-11T15:21:34.000Z,94.0,COMPLETED,,Đi đến thùng màu cam,box,vi,2,8,4,0,afternoon
+msn_8b925338,robot_02,site_lab_c,op_03,2025-11-11T19:13:00.000Z,2025-11-11T19:14:31.000Z,91.4,FAILED,STUCK_UNRECOVERED,Go to the grey tote,tote,en,0,4,1,0,afternoon
+msn_b2180c77,robot_02,site_warehouse_a,op_02,2025-11-12T23:56:00.000Z,2025-11-12T23:57:40.000Z,100.6,COMPLETED,,Go to the blue barrel,barrel,en,0,6,2,3,night
+msn_e136b6aa,robot_02,site_staging_b,op_02,2025-11-12T15:28:00.000Z,2025-11-12T15:28:44.000Z,44.3,FAILED,STUCK_UNRECOVERED,Tìm khay nhựa ở góc phải,tote,vi,0,4,1,0,afternoon
+msn_a5251a23,robot_02,site_warehouse_a,op_04,2025-11-13T13:54:00.000Z,2025-11-13T13:56:16.000Z,136.2,FAILED,VLM_NO_RECOGNITION,Tìm khay nhựa ở góc phải,tote,vi,0,4,1,0,afternoon
+msn_90b3892b,robot_02,site_lab_c,op_04,2025-11-13T15:48:00.000Z,2025-11-13T15:49:53.000Z,113.4,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,0,6,2,0,afternoon
+msn_3cf28198,robot_02,site_staging_b,op_05,2025-11-14T22:19:00.000Z,2025-11-14T22:21:22.000Z,142.7,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,0,6,2,3,night
+msn_77fbfbe4,robot_01,site_warehouse_a,op_02,2025-11-14T07:57:00.000Z,2025-11-14T07:58:04.000Z,64.1,FAILED,VLM_NO_RECOGNITION,Đến chỗ khay màu xám,tote,vi,0,4,1,0,morning
+msn_a9ee949d,robot_01,site_lab_c,op_05,2025-11-15T06:11:00.000Z,2025-11-15T06:12:11.000Z,71.7,COMPLETED,,Go to the blue barrel,barrel,en,0,6,2,0,morning
+msn_7522fda4,robot_01,site_staging_b,op_04,2025-11-15T13:21:00.000Z,2025-11-15T13:22:19.000Z,79.6,COMPLETED,,Go to the orange box,box,en,0,6,2,0,afternoon
+msn_2fed1746,robot_02,site_warehouse_a,op_02,2025-11-16T08:15:00.000Z,2025-11-16T08:16:31.000Z,91.7,COMPLETED,,Find the cardboard box near the wall,box,en,1,7,3,0,morning
+msn_c600d972,robot_01,site_warehouse_a,op_02,2025-11-16T17:16:00.000Z,2025-11-16T17:17:12.000Z,72.6,COMPLETED,,Find the plastic tote,tote,en,0,6,2,1,afternoon
+msn_797f2978,robot_02,site_lab_c,op_04,2025-11-17T15:59:00.000Z,2025-11-17T16:00:10.000Z,70.6,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,afternoon
+msn_703aac1f,robot_02,site_warehouse_a,op_01,2025-11-18T02:30:00.000Z,2025-11-18T02:31:11.000Z,71.3,COMPLETED,,Go to the grey tote,tote,en,2,8,4,0,night
+msn_d18fc841,robot_01,site_lab_c,op_05,2025-11-18T23:36:00.000Z,2025-11-18T23:37:37.000Z,97.5,COMPLETED,,Navigate to the wooden pallet,pallet,en,3,9,5,0,night
+msn_b1764947,robot_01,site_staging_b,op_01,2025-11-18T10:08:00.000Z,2025-11-18T10:09:09.000Z,69.3,COMPLETED,,Find the barrel in corner,barrel,en,0,6,2,0,morning
+msn_6ed12a84,robot_01,site_warehouse_a,op_02,2025-11-19T06:16:00.000Z,2025-11-19T06:17:32.000Z,92.4,COMPLETED,,Go to the orange box,box,en,0,6,2,0,morning
+msn_c90c3f1b,robot_01,site_staging_b,op_01,2025-11-19T12:10:00.000Z,2025-11-19T12:11:14.000Z,74.7,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,0,6,2,0,morning
+msn_caf138f5,robot_01,site_warehouse_a,op_01,2025-11-20T13:23:00.000Z,2025-11-20T13:24:50.000Z,110.9,COMPLETED,,Find the cardboard box near the wall,box,en,1,7,3,0,afternoon
+msn_fc3dbd31,robot_02,site_lab_c,op_01,2025-11-20T19:52:00.000Z,2025-11-20T19:53:47.000Z,107.2,COMPLETED,,Find the plastic tote,tote,en,2,8,4,3,afternoon
+msn_eae9f248,robot_02,site_warehouse_a,op_02,2025-11-21T13:36:00.000Z,2025-11-21T13:37:22.000Z,82.0,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,morning
+msn_5c803218,robot_02,site_warehouse_a,op_01,2025-11-21T14:12:00.000Z,2025-11-21T14:13:57.000Z,117.4,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,afternoon
+msn_d47d8205,robot_01,site_staging_b,op_02,2025-11-23T03:40:00.000Z,2025-11-23T03:41:58.000Z,118.9,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,night
+msn_f24635bb,robot_01,site_staging_b,op_03,2025-11-22T20:58:00.000Z,2025-11-22T21:00:13.000Z,133.2,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,0,afternoon
+msn_ce4fa6cc,robot_02,site_staging_b,op_01,2025-11-23T07:21:00.000Z,2025-11-23T07:23:12.000Z,132.8,COMPLETED,,Navigate to the wooden pallet,pallet,en,3,9,5,0,morning
+msn_0bf1f550,robot_02,site_warehouse_a,op_05,2025-11-23T11:14:00.000Z,2025-11-23T11:14:49.000Z,49.6,COMPLETED,,Navigate to the wooden pallet,pallet,en,1,7,3,0,morning
+msn_d243a6d7,robot_01,site_staging_b,op_04,2025-11-24T13:17:00.000Z,2025-11-24T13:18:35.000Z,95.0,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,morning
+msn_16389499,robot_01,site_lab_c,op_04,2025-11-24T17:10:00.000Z,2025-11-24T17:11:14.000Z,74.1,COMPLETED,,Go to the orange box,box,en,0,6,2,0,afternoon
+msn_77428235,robot_02,site_staging_b,op_04,2025-11-25T13:24:00.000Z,2025-11-25T13:27:13.000Z,193.8,TIMEOUT,VLM_NO_RECOGNITION,Đến chỗ khay màu xám,tote,vi,0,4,1,0,afternoon
+msn_bb84a94e,robot_01,site_warehouse_a,op_04,2025-11-25T14:32:00.000Z,2025-11-25T14:33:40.000Z,100.8,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,afternoon
+msn_cb466a20,robot_02,site_warehouse_a,op_01,2025-11-26T09:29:00.000Z,2025-11-26T09:32:13.000Z,193.5,TIMEOUT,VLM_NO_RECOGNITION,Tìm thùng các-tông bên trái,box,vi,0,4,1,0,morning
+msn_9bb90b33,robot_02,site_warehouse_a,op_02,2025-11-26T23:07:00.000Z,2025-11-26T23:09:14.000Z,134.6,FAILED,STUCK_UNRECOVERED,Find the plastic tote,tote,en,0,4,1,0,night
+msn_2c945cc2,robot_02,site_warehouse_a,op_05,2025-11-27T08:30:00.000Z,2025-11-27T08:31:06.000Z,66.8,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,3,morning
+msn_cf081e26,robot_02,site_warehouse_a,op_01,2025-11-27T13:28:00.000Z,2025-11-27T13:28:53.000Z,53.2,COMPLETED,,Go to the grey tote,tote,en,2,8,4,3,morning
+msn_4167ec38,robot_02,site_warehouse_a,op_05,2025-11-28T14:49:00.000Z,2025-11-28T14:50:29.000Z,89.7,FAILED,TIMEOUT,Tìm khay nhựa ở góc phải,tote,vi,0,4,1,0,afternoon
+msn_c30d5663,robot_02,site_lab_c,op_05,2025-11-28T09:17:00.000Z,2025-11-28T09:18:19.000Z,79.4,COMPLETED,,Go to the blue barrel,barrel,en,3,9,5,0,morning
+msn_3f2f3f2f,robot_02,site_warehouse_a,op_05,2025-11-29T10:43:00.000Z,2025-11-29T10:44:08.000Z,68.5,COMPLETED,,Go to the orange box,box,en,0,6,2,0,morning
+msn_4b8f92c0,robot_01,site_lab_c,op_02,2025-11-29T20:53:00.000Z,2025-11-29T20:54:30.000Z,90.3,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,afternoon
+msn_5ba36374,robot_02,site_staging_b,op_03,2025-11-30T08:59:00.000Z,2025-11-30T09:00:16.000Z,76.9,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,morning
+msn_5638b2f0,robot_02,site_warehouse_a,op_01,2025-11-30T13:07:00.000Z,2025-11-30T13:09:14.000Z,134.6,FAILED,VLM_NO_RECOGNITION,Find the barrel in corner,barrel,en,0,4,1,0,afternoon
+msn_21e20c56,robot_01,site_staging_b,op_04,2025-12-01T14:10:00.000Z,2025-12-01T14:11:27.000Z,87.6,FAILED,VLM_NO_RECOGNITION,Tìm thùng các-tông bên trái,box,vi,0,4,1,0,afternoon
+msn_c2d84eaa,robot_02,site_warehouse_a,op_05,2025-12-01T10:26:00.000Z,2025-12-01T10:27:44.000Z,104.4,COMPLETED,,Go to the grey tote,tote,en,0,6,2,0,morning
+msn_a9d51db8,robot_01,site_warehouse_a,op_01,2025-12-02T17:40:00.000Z,2025-12-02T17:41:38.000Z,98.0,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,afternoon
+msn_27c4fec3,robot_02,site_staging_b,op_03,2025-12-02T13:54:00.000Z,2025-12-02T13:55:50.000Z,110.8,COMPLETED,,Đi đến thùng màu cam,box,vi,3,9,5,0,afternoon
+msn_15b45bd3,robot_01,site_lab_c,op_05,2025-12-03T14:46:00.000Z,2025-12-03T14:47:09.000Z,69.2,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,afternoon
+msn_1af0fa36,robot_01,site_warehouse_a,op_02,2025-12-03T23:48:00.000Z,2025-12-03T23:49:48.000Z,108.3,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,night
+msn_b4d0d1dc,robot_02,site_warehouse_a,op_03,2025-12-04T15:24:00.000Z,2025-12-04T15:24:50.000Z,50.5,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,0,afternoon
+msn_513c676f,robot_01,site_staging_b,op_02,2025-12-04T20:30:00.000Z,2025-12-04T20:31:20.000Z,80.2,COMPLETED,,Find the plastic tote,tote,en,3,9,5,0,afternoon
+msn_7c43ba04,robot_01,site_staging_b,op_05,2025-12-05T19:52:00.000Z,2025-12-05T19:52:27.000Z,27.6,FAILED,TIMEOUT,Đi đến thùng màu cam,box,vi,0,4,1,0,afternoon
+msn_7674145e,robot_01,site_warehouse_a,op_01,2025-12-05T18:37:00.000Z,2025-12-05T18:38:28.000Z,88.4,FAILED,STUCK_UNRECOVERED,Tìm thùng các-tông bên trái,box,vi,0,4,1,0,afternoon
+msn_aa5a1f98,robot_02,site_staging_b,op_05,2025-12-06T12:36:00.000Z,2025-12-06T12:37:20.000Z,80.1,FAILED,TIMEOUT,Go to the blue barrel,barrel,en,0,4,1,0,morning
+msn_72b054ec,robot_02,site_lab_c,op_05,2025-12-06T12:50:00.000Z,2025-12-06T12:51:36.000Z,96.8,COMPLETED,,Đến chỗ khay màu xám,tote,vi,1,7,3,0,morning
+msn_2b4d180d,robot_01,site_warehouse_a,op_04,2025-12-07T08:43:00.000Z,2025-12-07T08:44:12.000Z,72.3,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,2,8,4,0,morning
+msn_920b5042,robot_01,site_staging_b,op_04,2025-12-07T13:49:00.000Z,2025-12-07T13:51:18.000Z,138.4,COMPLETED,,Go to the blue barrel,barrel,en,0,6,2,0,morning
+msn_8ac821ff,robot_01,site_staging_b,op_02,2025-12-08T10:11:00.000Z,2025-12-08T10:11:48.000Z,48.7,FAILED,VLM_NO_RECOGNITION,Tìm thùng các-tông bên trái,box,vi,0,4,1,0,morning
+msn_b396ac8f,robot_01,site_lab_c,op_05,2025-12-09T01:31:00.000Z,2025-12-09T01:32:36.000Z,96.3,COMPLETED,,Go to the blue barrel,barrel,en,0,6,2,0,night
+msn_b1734046,robot_02,site_warehouse_a,op_04,2025-12-09T10:15:00.000Z,2025-12-09T10:16:08.000Z,68.1,COMPLETED,,Go to the grey tote,tote,en,0,6,2,0,morning
+msn_99fe0d51,robot_02,site_warehouse_a,op_04,2025-12-10T02:50:00.000Z,2025-12-10T02:51:29.000Z,90.0,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,2,night
+msn_e8e36ab8,robot_02,site_lab_c,op_04,2025-12-10T18:26:00.000Z,2025-12-10T18:27:18.000Z,78.2,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,afternoon
+msn_9113bef0,robot_01,site_warehouse_a,op_03,2025-12-10T13:35:00.000Z,2025-12-10T13:36:18.000Z,78.1,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,2,morning
+msn_bd6737fe,robot_02,site_warehouse_a,op_04,2025-12-11T18:26:00.000Z,2025-12-11T18:27:30.000Z,90.4,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,afternoon
+msn_8fc8a5d4,robot_02,site_warehouse_a,op_03,2025-12-11T17:18:00.000Z,2025-12-11T17:18:52.000Z,52.3,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,2,8,4,0,afternoon
+msn_4c4cd974,robot_01,site_warehouse_a,op_01,2025-12-12T12:53:00.000Z,2025-12-12T12:54:54.000Z,114.8,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,0,6,2,0,morning
+msn_13579288,robot_01,site_warehouse_a,op_04,2025-12-12T12:20:00.000Z,2025-12-12T12:21:19.000Z,79.7,COMPLETED,,Đi đến thùng màu cam,box,vi,1,7,3,0,morning
+msn_f487047b,robot_01,site_staging_b,op_04,2025-12-13T08:16:00.000Z,2025-12-13T08:16:57.000Z,57.9,COMPLETED,,Go to the grey tote,tote,en,0,6,2,0,morning
+msn_9051a4f4,robot_02,site_warehouse_a,op_01,2025-12-13T07:42:00.000Z,2025-12-13T07:43:46.000Z,106.4,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,3,9,5,0,morning
+msn_03ca524c,robot_01,site_staging_b,op_05,2025-12-14T22:06:00.000Z,2025-12-14T22:08:07.000Z,127.9,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,night
+msn_b4c26bee,robot_02,site_staging_b,op_03,2025-12-14T19:52:00.000Z,2025-12-14T19:53:53.000Z,113.5,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,0,6,2,0,afternoon
+msn_3a6620cf,robot_01,site_warehouse_a,op_05,2025-12-15T15:06:00.000Z,2025-12-15T15:07:16.000Z,76.3,COMPLETED,,Go to the orange box,box,en,0,6,2,2,afternoon
+msn_9dee7a65,robot_01,site_warehouse_a,op_04,2025-12-15T13:19:00.000Z,2025-12-15T13:19:57.000Z,57.6,COMPLETED,,Go to the grey tote,tote,en,1,7,3,0,afternoon
+msn_702630cc,robot_02,site_staging_b,op_01,2025-12-16T16:04:00.000Z,2025-12-16T16:05:11.000Z,71.1,COMPLETED,,Đi đến thùng màu cam,box,vi,2,8,4,0,afternoon
+msn_2976409b,robot_01,site_warehouse_a,op_05,2025-12-16T15:44:00.000Z,2025-12-16T15:46:14.000Z,134.0,COMPLETED,,Find the barrel in corner,barrel,en,2,8,4,0,afternoon
+msn_a0b2ee82,robot_02,site_warehouse_a,op_01,2025-12-17T11:22:00.000Z,2025-12-17T11:23:53.000Z,114.0,COMPLETED,,Find the barrel in corner,barrel,en,0,6,2,0,morning
+msn_f8bdfeb5,robot_01,site_staging_b,op_02,2025-12-17T15:13:00.000Z,2025-12-17T15:14:25.000Z,85.7,FAILED,TIMEOUT,Tìm khay nhựa ở góc phải,tote,vi,0,4,1,0,afternoon
+msn_9a80691a,robot_02,site_staging_b,op_05,2025-12-19T03:19:00.000Z,2025-12-19T03:19:29.000Z,29.4,FAILED,TIMEOUT,Go to the pallet near zone B,pallet,en,0,4,1,0,night
+msn_7748acf3,robot_02,site_staging_b,op_03,2025-12-18T15:54:00.000Z,2025-12-18T15:55:35.000Z,95.9,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,afternoon
+msn_00be322b,robot_01,site_staging_b,op_05,2025-12-19T19:39:00.000Z,2025-12-19T19:41:27.000Z,147.8,FAILED,STUCK_UNRECOVERED,Đến chỗ khay màu xám,tote,vi,0,4,1,2,afternoon
+msn_ac75d63a,robot_02,site_staging_b,op_02,2025-12-19T06:11:00.000Z,2025-12-19T06:12:42.000Z,102.6,FAILED,VLM_NO_RECOGNITION,Đến pallet gỗ phía trước,pallet,vi,0,4,1,0,morning
+msn_ede699c3,robot_02,site_staging_b,op_04,2025-12-20T08:58:00.000Z,2025-12-20T09:00:03.000Z,123.5,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,2,8,4,0,morning
+msn_efc54b70,robot_01,site_warehouse_a,op_05,2025-12-20T17:21:00.000Z,2025-12-20T17:22:42.000Z,102.6,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,3,9,5,0,afternoon
+msn_c4a74933,robot_02,site_staging_b,op_01,2025-12-22T04:33:00.000Z,2025-12-22T04:33:18.000Z,18.2,ABORTED,VLM_NO_RECOGNITION,Tìm thùng các-tông bên trái,box,vi,0,4,1,0,night
+msn_21a9d23a,robot_02,site_staging_b,op_03,2025-12-21T10:32:00.000Z,2025-12-21T10:33:27.000Z,87.8,COMPLETED,,Go to the orange box,box,en,1,7,3,0,morning
+msn_03060671,robot_01,site_warehouse_a,op_03,2025-12-22T08:17:00.000Z,2025-12-22T08:18:38.000Z,98.3,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,morning
+msn_341f5689,robot_02,site_lab_c,op_02,2025-12-22T15:12:00.000Z,2025-12-22T15:13:11.000Z,71.6,COMPLETED,,Go to the pallet near zone B,pallet,en,3,9,5,0,afternoon
+msn_73c929d2,robot_02,site_staging_b,op_01,2025-12-23T15:04:00.000Z,2025-12-23T15:05:24.000Z,84.7,COMPLETED,,Find the cardboard box near the wall,box,en,3,9,5,2,afternoon
+msn_8d0510ec,robot_01,site_lab_c,op_03,2025-12-23T14:20:00.000Z,2025-12-23T14:21:35.000Z,95.5,COMPLETED,,Find the plastic tote,tote,en,2,8,4,0,afternoon
+msn_78d73d4b,robot_01,site_staging_b,op_03,2025-12-24T13:48:00.000Z,2025-12-24T13:50:09.000Z,129.6,COMPLETED,,Go to the grey tote,tote,en,0,6,2,0,afternoon
+msn_575c843d,robot_02,site_lab_c,op_02,2025-12-24T11:07:00.000Z,2025-12-24T11:08:27.000Z,87.2,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,morning
+msn_c7c32f42,robot_02,site_lab_c,op_04,2025-12-25T19:55:00.000Z,2025-12-25T19:56:02.000Z,62.2,COMPLETED,,Find the plastic tote,tote,en,0,6,2,0,afternoon
+msn_a173a28d,robot_01,site_staging_b,op_05,2025-12-25T10:29:00.000Z,2025-12-25T10:30:30.000Z,90.3,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,3,9,5,0,morning
+msn_da73f6f3,robot_02,site_warehouse_a,op_03,2025-12-26T08:42:00.000Z,2025-12-26T08:43:50.000Z,110.8,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,morning
+msn_47d35a2c,robot_02,site_warehouse_a,op_01,2025-12-26T13:25:00.000Z,2025-12-26T13:26:22.000Z,82.7,COMPLETED,,Go to the pallet near zone B,pallet,en,3,9,5,0,morning
+msn_732b8798,robot_01,site_warehouse_a,op_02,2025-12-27T06:01:00.000Z,2025-12-27T06:01:31.000Z,31.2,FAILED,TIMEOUT,Tìm khay nhựa ở góc phải,tote,vi,0,4,1,0,morning
+msn_fa8c3c21,robot_02,site_warehouse_a,op_03,2025-12-28T03:44:00.000Z,2025-12-28T03:44:23.000Z,23.1,FAILED,VLM_NO_RECOGNITION,Navigate to the wooden pallet,pallet,en,0,4,1,0,night
+msn_873c4d07,robot_01,site_warehouse_a,op_04,2025-12-28T17:06:00.000Z,2025-12-28T17:07:43.000Z,103.1,FAILED,STUCK_UNRECOVERED,Go to the grey tote,tote,en,0,4,1,1,afternoon
+msn_5865f865,robot_02,site_warehouse_a,op_04,2025-12-28T18:21:00.000Z,2025-12-28T18:22:22.000Z,82.0,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,0,afternoon
+msn_50f1192d,robot_02,site_warehouse_a,op_01,2025-12-30T00:31:00.000Z,2025-12-30T00:33:23.000Z,143.9,COMPLETED,,Go to the grey tote,tote,en,0,6,2,2,night
+msn_c4b70476,robot_01,site_warehouse_a,op_04,2025-12-29T22:52:00.000Z,2025-12-29T22:53:53.000Z,114.0,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,2,8,4,0,night
+msn_a477e826,robot_01,site_warehouse_a,op_05,2025-12-30T20:44:00.000Z,2025-12-30T20:46:09.000Z,129.6,COMPLETED,,Find the plastic tote,tote,en,1,7,3,0,afternoon
+msn_5b550501,robot_02,site_warehouse_a,op_01,2025-12-30T13:03:00.000Z,2025-12-30T13:03:53.000Z,53.2,COMPLETED,,Go to the grey tote,tote,en,0,6,2,0,afternoon
+msn_ddaab302,robot_01,site_warehouse_a,op_02,2025-12-31T16:24:00.000Z,2025-12-31T16:25:16.000Z,76.4,FAILED,OPERATOR_CANCEL,Đến chỗ khay màu xám,tote,vi,0,4,1,0,afternoon
+msn_0432959b,robot_02,site_staging_b,op_04,2025-12-31T16:56:00.000Z,2025-12-31T16:57:29.000Z,89.6,ABORTED,STUCK_UNRECOVERED,Go to the pallet near zone B,pallet,en,0,4,1,0,afternoon
+msn_cda8d61c,robot_01,site_warehouse_a,op_01,2026-01-01T23:58:00.000Z,2026-01-01T23:59:04.000Z,64.5,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,night
+msn_b97c6b64,robot_02,site_warehouse_a,op_01,2026-01-01T15:55:00.000Z,2026-01-01T15:57:15.000Z,135.1,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,afternoon
+msn_9682042d,robot_02,site_staging_b,op_03,2026-01-02T12:23:00.000Z,2026-01-02T12:24:23.000Z,84.0,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,morning
+msn_9a1241da,robot_02,site_warehouse_a,op_02,2026-01-02T14:30:00.000Z,2026-01-02T14:31:13.000Z,73.6,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,2,afternoon
+msn_1eec7e99,robot_02,site_staging_b,op_01,2026-01-03T20:29:00.000Z,2026-01-03T20:30:31.000Z,92.0,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,afternoon
+msn_43dba46d,robot_01,site_staging_b,op_03,2026-01-03T09:35:00.000Z,2026-01-03T09:36:45.000Z,105.8,COMPLETED,,Tìm thùng phi màu xanh,barrel,vi,0,6,2,0,morning
+msn_6d8a519f,robot_01,site_staging_b,op_03,2026-01-04T20:21:00.000Z,2026-01-04T20:22:38.000Z,98.7,COMPLETED,,Tìm thùng phi màu xanh,barrel,vi,0,6,2,0,afternoon
+msn_3ac14c76,robot_01,site_staging_b,op_04,2026-01-05T02:25:00.000Z,2026-01-05T02:26:51.000Z,111.5,COMPLETED,,Find the plastic tote,tote,en,2,8,4,0,night
+msn_f5d3bf96,robot_02,site_warehouse_a,op_02,2026-01-05T08:53:00.000Z,2026-01-05T08:54:17.000Z,77.6,FAILED,STUCK_UNRECOVERED,Go to the grey tote,tote,en,0,4,1,1,morning
+msn_bb9744cd,robot_02,site_lab_c,op_04,2026-01-05T17:40:00.000Z,2026-01-05T17:40:45.000Z,45.8,COMPLETED,,Navigate to the wooden pallet,pallet,en,1,7,3,0,afternoon
+msn_64ec70cb,robot_01,site_warehouse_a,op_05,2026-01-06T11:52:00.000Z,2026-01-06T11:52:37.000Z,37.0,FAILED,OPERATOR_CANCEL,Go to the grey tote,tote,en,0,4,1,0,morning
+msn_cbe19ee0,robot_01,site_warehouse_a,op_05,2026-01-06T08:59:00.000Z,2026-01-06T09:00:28.000Z,88.5,COMPLETED,,Go to the orange box,box,en,0,6,2,0,morning
+msn_f76a70b1,robot_01,site_warehouse_a,op_01,2026-01-07T13:12:00.000Z,2026-01-07T13:13:40.000Z,101.0,COMPLETED,,Đến chỗ khay màu xám,tote,vi,1,7,3,0,afternoon
+msn_9d525ae0,robot_01,site_lab_c,op_01,2026-01-07T14:59:00.000Z,2026-01-07T15:00:35.000Z,95.7,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,afternoon
+msn_543c9ce2,robot_02,site_warehouse_a,op_02,2026-01-08T10:43:00.000Z,2026-01-08T10:45:22.000Z,142.6,COMPLETED,,Find the plastic tote,tote,en,0,6,2,0,morning
+msn_7eadf185,robot_01,site_lab_c,op_04,2026-01-09T03:07:00.000Z,2026-01-09T03:08:23.000Z,83.4,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,night
+msn_173ab639,robot_02,site_staging_b,op_04,2026-01-09T11:09:00.000Z,2026-01-09T11:10:01.000Z,61.7,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,morning
+msn_9e884f19,robot_02,site_warehouse_a,op_05,2026-01-09T08:31:00.000Z,2026-01-09T08:32:55.000Z,115.8,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,morning
+msn_ee986757,robot_02,site_warehouse_a,op_01,2026-01-10T13:48:00.000Z,2026-01-10T13:49:53.000Z,113.6,COMPLETED,,Go to the grey tote,tote,en,2,8,4,0,afternoon
+msn_5da6282f,robot_02,site_warehouse_a,op_05,2026-01-10T09:18:00.000Z,2026-01-10T09:20:44.000Z,164.4,COMPLETED,,Go to the blue barrel,barrel,en,0,6,2,0,morning
+msn_74961f07,robot_01,site_staging_b,op_05,2026-01-11T15:56:00.000Z,2026-01-11T15:57:50.000Z,110.5,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,0,6,2,0,afternoon
+msn_bd29e4ae,robot_02,site_staging_b,op_04,2026-01-12T01:52:00.000Z,2026-01-12T01:53:10.000Z,70.1,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,1,7,3,2,night
+msn_879a044a,robot_02,site_warehouse_a,op_03,2026-01-12T07:49:00.000Z,2026-01-12T07:52:04.000Z,184.4,TIMEOUT,OPERATOR_CANCEL,Find the plastic tote,tote,en,0,4,1,1,morning
+msn_6c8617cd,robot_01,site_staging_b,op_01,2026-01-12T21:53:00.000Z,2026-01-12T21:54:04.000Z,64.1,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,0,6,2,0,night
+msn_d3e4129c,robot_01,site_lab_c,op_04,2026-01-13T13:17:00.000Z,2026-01-13T13:18:21.000Z,81.2,COMPLETED,,Go to the blue barrel,barrel,en,0,6,2,0,afternoon
+msn_d1d41c52,robot_01,site_warehouse_a,op_02,2026-01-13T17:20:00.000Z,2026-01-13T17:23:06.000Z,186.4,TIMEOUT,TIMEOUT,Tìm thùng các-tông bên trái,box,vi,0,4,1,0,afternoon
+msn_87de0dc7,robot_01,site_lab_c,op_05,2026-01-15T00:58:00.000Z,2026-01-15T00:59:06.000Z,66.0,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,2,8,4,0,night
+msn_95b4cc56,robot_01,site_lab_c,op_05,2026-01-14T13:30:00.000Z,2026-01-14T13:32:12.000Z,132.7,COMPLETED,,Go to the blue barrel,barrel,en,0,6,2,0,afternoon
+msn_cbf0abea,robot_01,site_warehouse_a,op_01,2026-01-15T06:37:00.000Z,2026-01-15T06:38:26.000Z,86.6,FAILED,VLM_NO_RECOGNITION,Go to the grey tote,tote,en,0,4,1,0,morning
+msn_8102e0fa,robot_01,site_warehouse_a,op_01,2026-01-15T19:57:00.000Z,2026-01-15T19:59:09.000Z,129.3,COMPLETED,,Tìm thùng phi màu xanh,barrel,vi,0,6,2,0,afternoon
+msn_e3900253,robot_01,site_staging_b,op_05,2026-01-16T23:53:00.000Z,2026-01-16T23:55:26.000Z,146.2,FAILED,STUCK_UNRECOVERED,Go to the pallet near zone B,pallet,en,0,4,1,0,night
+msn_0f162aed,robot_01,site_warehouse_a,op_01,2026-01-16T11:09:00.000Z,2026-01-16T11:10:54.000Z,114.2,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,morning
+msn_8150da5f,robot_01,site_lab_c,op_02,2026-01-17T10:11:00.000Z,2026-01-17T10:12:41.000Z,101.2,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,0,6,2,0,morning
+msn_7bf48b44,robot_02,site_warehouse_a,op_05,2026-01-17T23:27:00.000Z,2026-01-17T23:29:20.000Z,140.6,FAILED,TIMEOUT,Find the plastic tote,tote,en,0,4,1,0,night
+msn_731ff4e4,robot_01,site_staging_b,op_01,2026-01-18T13:32:00.000Z,2026-01-18T13:32:49.000Z,49.4,FAILED,VLM_NO_RECOGNITION,Find the plastic tote,tote,en,0,4,1,3,afternoon
+msn_801a883e,robot_02,site_staging_b,op_02,2026-01-18T20:19:00.000Z,2026-01-18T20:21:02.000Z,122.6,COMPLETED,,Find the barrel in corner,barrel,en,1,7,3,0,afternoon
+msn_d40ad5cd,robot_02,site_warehouse_a,op_03,2026-01-19T12:03:00.000Z,2026-01-19T12:06:11.000Z,191.9,TIMEOUT,TIMEOUT,Find the plastic tote,tote,en,0,4,1,0,morning
+msn_341234a6,robot_02,site_lab_c,op_04,2026-01-19T17:57:00.000Z,2026-01-19T17:58:18.000Z,78.7,COMPLETED,,Go to the orange box,box,en,0,6,2,0,afternoon
+msn_b162dbe6,robot_01,site_staging_b,op_04,2026-01-21T00:18:00.000Z,2026-01-21T00:18:57.000Z,57.7,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,night
+msn_ad629d87,robot_01,site_staging_b,op_04,2026-01-20T11:49:00.000Z,2026-01-20T11:52:02.000Z,182.1,TIMEOUT,STUCK_UNRECOVERED,Tìm khay nhựa ở góc phải,tote,vi,0,4,1,2,morning
+msn_7ba2bb0c,robot_02,site_staging_b,op_03,2026-01-21T09:28:00.000Z,2026-01-21T09:29:22.000Z,82.2,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,morning
+msn_4603cf43,robot_02,site_warehouse_a,op_02,2026-01-21T14:05:00.000Z,2026-01-21T14:05:32.000Z,32.8,COMPLETED,,Tìm thùng phi màu xanh,barrel,vi,0,6,2,3,afternoon
+msn_23c56723,robot_01,site_staging_b,op_01,2026-01-22T19:46:00.000Z,2026-01-22T19:47:01.000Z,61.8,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,0,6,2,0,afternoon
+msn_9d87ee84,robot_01,site_warehouse_a,op_03,2026-01-22T11:15:00.000Z,2026-01-22T11:17:07.000Z,127.0,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,morning
+msn_c14b0f54,robot_02,site_lab_c,op_04,2026-01-24T04:40:00.000Z,2026-01-24T04:41:23.000Z,83.3,FAILED,VLM_NO_RECOGNITION,Find the plastic tote,tote,en,0,4,1,0,night
+msn_c691be99,robot_02,site_warehouse_a,op_05,2026-01-23T14:23:00.000Z,2026-01-23T14:24:17.000Z,77.5,COMPLETED,,Go to the orange box,box,en,1,7,3,0,afternoon
+msn_bfe4ab6e,robot_02,site_warehouse_a,op_03,2026-01-24T11:05:00.000Z,2026-01-24T11:06:45.000Z,105.3,COMPLETED,,Go to the blue barrel,barrel,en,0,6,2,0,morning
+msn_dc19c1dd,robot_01,site_lab_c,op_05,2026-01-24T22:42:00.000Z,2026-01-24T22:43:17.000Z,77.9,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,night
+msn_26e425e7,robot_02,site_warehouse_a,op_03,2026-01-25T23:03:00.000Z,2026-01-25T23:04:28.000Z,88.0,COMPLETED,,Navigate to the wooden pallet,pallet,en,2,8,4,0,night
+msn_72d47382,robot_01,site_staging_b,op_05,2026-01-26T02:34:00.000Z,2026-01-26T02:36:04.000Z,124.7,FAILED,VLM_NO_RECOGNITION,Find the plastic tote,tote,en,0,4,1,0,night
+msn_0d01620e,robot_01,site_warehouse_a,op_05,2026-01-26T13:10:00.000Z,2026-01-26T13:11:17.000Z,78.0,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,afternoon
+msn_8a2ad83d,robot_01,site_warehouse_a,op_01,2026-01-26T13:43:00.000Z,2026-01-26T13:44:31.000Z,91.1,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,3,afternoon
+msn_3fda29cb,robot_02,site_staging_b,op_01,2026-01-28T03:07:00.000Z,2026-01-28T03:08:31.000Z,91.3,FAILED,TIMEOUT,Tìm khay nhựa ở góc phải,tote,vi,0,4,1,1,night
+msn_1c7d2b54,robot_02,site_warehouse_a,op_02,2026-01-27T21:54:00.000Z,2026-01-27T21:55:01.000Z,61.5,COMPLETED,,Go to the blue barrel,barrel,en,0,6,2,3,night
+msn_7f02ee3d,robot_01,site_staging_b,op_02,2026-01-28T20:48:00.000Z,2026-01-28T20:50:15.000Z,135.2,ABORTED,VLM_NO_RECOGNITION,Đến chỗ khay màu xám,tote,vi,0,4,1,0,afternoon
+msn_6f4a5354,robot_02,site_warehouse_a,op_04,2026-01-28T13:29:00.000Z,2026-01-28T13:30:39.000Z,99.7,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,0,afternoon
+msn_6578d59c,robot_02,site_warehouse_a,op_02,2026-01-29T12:32:00.000Z,2026-01-29T12:33:24.000Z,84.8,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,0,6,2,3,morning
+msn_87825951,robot_02,site_warehouse_a,op_02,2026-01-30T02:51:00.000Z,2026-01-30T02:51:30.000Z,30,COMPLETED,,Đi đến thùng màu cam,box,vi,1,7,3,0,night
+msn_33938be2,robot_02,site_staging_b,op_02,2026-01-30T09:23:00.000Z,2026-01-30T09:26:02.000Z,182.9,TIMEOUT,VLM_NO_RECOGNITION,Find the barrel in corner,barrel,en,0,4,1,0,morning
+msn_ff8365d6,robot_02,site_lab_c,op_01,2026-01-30T06:40:00.000Z,2026-01-30T06:41:18.000Z,78.5,FAILED,VLM_NO_RECOGNITION,Go to the pallet near zone B,pallet,en,0,4,1,0,morning
+msn_b3cb386f,robot_01,site_warehouse_a,op_03,2026-01-31T19:40:00.000Z,2026-01-31T19:42:14.000Z,135.0,FAILED,VLM_NO_RECOGNITION,Navigate to the wooden pallet,pallet,en,0,4,1,0,afternoon
+msn_891a49f1,robot_02,site_warehouse_a,op_01,2026-01-31T13:20:00.000Z,2026-01-31T13:22:27.000Z,147.6,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,3,9,5,0,morning
+msn_6ab63ed7,robot_02,site_warehouse_a,op_04,2026-02-01T20:46:00.000Z,2026-02-01T20:47:56.000Z,116.7,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,afternoon
+msn_69bc6155,robot_01,site_warehouse_a,op_04,2026-02-01T06:59:00.000Z,2026-02-01T07:00:52.000Z,112.8,COMPLETED,,Go to the blue barrel,barrel,en,0,6,2,0,morning
+msn_f61a9eec,robot_01,site_warehouse_a,op_04,2026-02-03T01:13:00.000Z,2026-02-03T01:14:42.000Z,102.6,COMPLETED,,Find the plastic tote,tote,en,0,6,2,0,night
+msn_d5080d9a,robot_01,site_warehouse_a,op_04,2026-02-02T20:17:00.000Z,2026-02-02T20:18:17.000Z,77.3,COMPLETED,,Đi đến thùng màu cam,box,vi,3,9,5,0,afternoon
+msn_164390c6,robot_02,site_warehouse_a,op_04,2026-02-03T18:26:00.000Z,2026-02-03T18:27:18.000Z,78.4,COMPLETED,,Đi đến thùng màu cam,box,vi,3,9,5,0,afternoon
+msn_ab5ad830,robot_02,site_warehouse_a,op_01,2026-02-03T22:24:00.000Z,2026-02-03T22:27:07.000Z,187.5,TIMEOUT,OPERATOR_CANCEL,Đến chỗ khay màu xám,tote,vi,0,4,1,0,night
+msn_876069f7,robot_02,site_warehouse_a,op_02,2026-02-04T07:52:00.000Z,2026-02-04T07:52:46.000Z,46.4,FAILED,STUCK_UNRECOVERED,Tìm khay nhựa ở góc phải,tote,vi,0,4,1,2,morning
+msn_c73470d8,robot_01,site_staging_b,op_04,2026-02-04T23:21:00.000Z,2026-02-04T23:24:00.000Z,180.4,TIMEOUT,VLM_NO_RECOGNITION,Navigate to the wooden pallet,pallet,en,0,4,1,0,night
+msn_cf10c553,robot_02,site_staging_b,op_03,2026-02-05T13:08:00.000Z,2026-02-05T13:10:35.000Z,155.7,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,afternoon
+msn_6f61ef00,robot_02,site_staging_b,op_01,2026-02-05T16:38:00.000Z,2026-02-05T16:39:42.000Z,103.0,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,afternoon
+msn_d2b591ba,robot_02,site_warehouse_a,op_02,2026-02-06T16:17:00.000Z,2026-02-06T16:18:05.000Z,65.1,COMPLETED,,Go to the blue barrel,barrel,en,0,6,2,0,afternoon
+msn_e8a512b7,robot_01,site_lab_c,op_03,2026-02-06T13:12:00.000Z,2026-02-06T13:13:40.000Z,101.0,COMPLETED,,Go to the orange box,box,en,0,6,2,0,morning
+msn_b8379a13,robot_02,site_lab_c,op_02,2026-02-07T06:41:00.000Z,2026-02-07T06:42:57.000Z,117.4,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,0,6,2,3,morning
+msn_42ebe19e,robot_02,site_staging_b,op_03,2026-02-07T09:59:00.000Z,2026-02-07T10:00:49.000Z,109.0,FAILED,VLM_NO_RECOGNITION,Tìm thùng các-tông bên trái,box,vi,0,4,1,0,morning
+msn_bbb599c8,robot_02,site_warehouse_a,op_03,2026-02-08T09:16:00.000Z,2026-02-08T09:17:05.000Z,66.0,FAILED,VLM_NO_RECOGNITION,Tìm thùng phi màu xanh,barrel,vi,0,4,1,0,morning
+msn_a482b806,robot_02,site_lab_c,op_03,2026-02-08T19:38:00.000Z,2026-02-08T19:40:43.000Z,163.4,COMPLETED,,Go to the grey tote,tote,en,3,9,5,0,afternoon
+msn_0d2cdc3d,robot_02,site_lab_c,op_02,2026-02-09T14:22:00.000Z,2026-02-09T14:25:14.000Z,194.7,TIMEOUT,OPERATOR_CANCEL,Go to the blue barrel,barrel,en,0,4,1,0,afternoon
+msn_ae94a97a,robot_02,site_staging_b,op_04,2026-02-09T20:07:00.000Z,2026-02-09T20:09:14.000Z,134.8,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,3,9,5,2,afternoon
+msn_5bb25232,robot_01,site_warehouse_a,op_02,2026-02-10T23:33:00.000Z,2026-02-10T23:34:16.000Z,76.2,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,night
+msn_fa54ee06,robot_02,site_warehouse_a,op_04,2026-02-10T19:03:00.000Z,2026-02-10T19:05:19.000Z,139.6,FAILED,TIMEOUT,Go to the pallet near zone B,pallet,en,0,4,1,0,afternoon
+msn_0714f2c8,robot_01,site_staging_b,op_03,2026-02-11T10:18:00.000Z,2026-02-11T10:19:34.000Z,94.5,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,0,morning
+msn_c2494fc7,robot_01,site_warehouse_a,op_02,2026-02-11T15:59:00.000Z,2026-02-11T16:00:00.000Z,60.7,FAILED,STUCK_UNRECOVERED,Tìm thùng phi màu xanh,barrel,vi,0,4,1,0,afternoon
+msn_1110d872,robot_02,site_warehouse_a,op_05,2026-02-12T20:55:00.000Z,2026-02-12T20:55:30.000Z,30,COMPLETED,,Go to the grey tote,tote,en,1,7,3,0,afternoon
+msn_f6e8f429,robot_01,site_lab_c,op_01,2026-02-12T07:48:00.000Z,2026-02-12T07:49:33.000Z,93.0,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,0,6,2,0,morning
+msn_f94694c6,robot_02,site_staging_b,op_01,2026-02-13T20:08:00.000Z,2026-02-13T20:09:33.000Z,93.9,COMPLETED,,Go to the grey tote,tote,en,0,6,2,0,afternoon
+msn_f04c037b,robot_01,site_staging_b,op_05,2026-02-13T12:44:00.000Z,2026-02-13T12:47:07.000Z,187.4,TIMEOUT,VLM_NO_RECOGNITION,Go to the orange box,box,en,0,4,1,0,morning
+msn_1039aa36,robot_02,site_staging_b,op_01,2026-02-14T07:23:00.000Z,2026-02-14T07:25:37.000Z,157.7,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,1,7,3,0,morning
+msn_120cbae1,robot_01,site_warehouse_a,op_02,2026-02-14T08:42:00.000Z,2026-02-14T08:43:26.000Z,86.6,COMPLETED,,Go to the grey tote,tote,en,0,6,2,0,morning
+msn_bc5d4387,robot_01,site_lab_c,op_05,2026-02-15T22:04:00.000Z,2026-02-15T22:05:19.000Z,79.6,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,2,night
+msn_0c06f12b,robot_02,site_lab_c,op_02,2026-02-15T08:32:00.000Z,2026-02-15T08:33:49.000Z,109.7,COMPLETED,,Find the plastic tote,tote,en,0,6,2,0,morning
+msn_97cd583e,robot_01,site_staging_b,op_04,2026-02-16T21:22:00.000Z,2026-02-16T21:23:07.000Z,67.7,COMPLETED,,Go to the orange box,box,en,0,6,2,2,night
+msn_d63c1c21,robot_01,site_warehouse_a,op_02,2026-02-16T18:57:00.000Z,2026-02-16T18:58:21.000Z,81.0,ABORTED,VLM_NO_RECOGNITION,Find the cardboard box near the wall,box,en,0,4,1,0,afternoon
+msn_2f454eca,robot_02,site_warehouse_a,op_02,2026-02-17T16:03:00.000Z,2026-02-17T16:04:10.000Z,70.8,COMPLETED,,Đến chỗ khay màu xám,tote,vi,2,8,4,2,afternoon
+msn_014f5b4e,robot_02,site_lab_c,op_01,2026-02-18T03:15:00.000Z,2026-02-18T03:16:33.000Z,93.4,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,night
+msn_cd160e45,robot_01,site_warehouse_a,op_02,2026-02-18T14:56:00.000Z,2026-02-18T14:56:56.000Z,56.7,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,0,6,2,0,afternoon
+msn_0e517281,robot_02,site_warehouse_a,op_03,2026-02-18T18:57:00.000Z,2026-02-18T18:57:37.000Z,37.4,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,3,afternoon
+msn_9549a1e7,robot_01,site_lab_c,op_02,2026-02-19T17:02:00.000Z,2026-02-19T17:04:14.000Z,134.2,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,afternoon
+msn_24736818,robot_02,site_lab_c,op_05,2026-02-19T10:11:00.000Z,2026-02-19T10:12:08.000Z,68.4,COMPLETED,,Đến chỗ khay màu xám,tote,vi,3,9,5,0,morning
+msn_7b0c529c,robot_01,site_lab_c,op_05,2026-02-20T12:01:00.000Z,2026-02-20T12:01:51.000Z,51.1,FAILED,TIMEOUT,Go to the pallet near zone B,pallet,en,0,4,1,0,morning
+msn_9537f4d6,robot_01,site_warehouse_a,op_01,2026-02-20T11:30:00.000Z,2026-02-20T11:32:11.000Z,131.3,COMPLETED,,Go to the grey tote,tote,en,1,7,3,2,morning
+msn_04bbe030,robot_02,site_staging_b,op_02,2026-02-21T07:17:00.000Z,2026-02-21T07:20:19.000Z,199.6,TIMEOUT,OPERATOR_CANCEL,Find the barrel in corner,barrel,en,0,4,1,0,morning
+msn_0dc78fc7,robot_02,site_staging_b,op_04,2026-02-21T12:22:00.000Z,2026-02-21T12:23:24.000Z,84.0,COMPLETED,,Find the plastic tote,tote,en,0,6,2,0,morning
+msn_6ca225f7,robot_01,site_warehouse_a,op_04,2026-02-22T15:58:00.000Z,2026-02-22T15:59:14.000Z,74.4,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,3,9,5,0,afternoon
+msn_75a4cd8e,robot_01,site_warehouse_a,op_03,2026-02-22T08:32:00.000Z,2026-02-22T08:32:49.000Z,49.8,FAILED,TIMEOUT,Go to the pallet near zone B,pallet,en,0,4,1,0,morning
+msn_a9d1c140,robot_02,site_warehouse_a,op_01,2026-02-23T14:52:00.000Z,2026-02-23T14:53:42.000Z,102.3,FAILED,TIMEOUT,Find the plastic tote,tote,en,0,4,1,0,afternoon
+msn_1fcc4080,robot_02,site_warehouse_a,op_03,2026-02-23T06:15:00.000Z,2026-02-23T06:16:36.000Z,96.1,COMPLETED,,Đến chỗ khay màu xám,tote,vi,2,8,4,2,morning
+msn_685833b8,robot_01,site_lab_c,op_02,2026-02-24T19:15:00.000Z,2026-02-24T19:17:15.000Z,135.4,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,0,6,2,1,afternoon
+msn_72b0c3ae,robot_02,site_lab_c,op_05,2026-02-25T04:02:00.000Z,2026-02-25T04:02:54.000Z,54.9,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,1,7,3,0,night
+msn_b8b1fbae,robot_02,site_staging_b,op_04,2026-02-25T07:58:00.000Z,2026-02-25T07:59:59.000Z,119.6,COMPLETED,,Go to the orange box,box,en,3,9,5,0,morning
+msn_568f1f78,robot_02,site_staging_b,op_05,2026-02-25T12:30:00.000Z,2026-02-25T12:32:05.000Z,125.0,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,morning
+msn_811a82b6,robot_01,site_staging_b,op_05,2026-02-26T06:28:00.000Z,2026-02-26T06:29:20.000Z,80.7,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,0,morning
+msn_142d1bf5,robot_02,site_warehouse_a,op_04,2026-02-26T12:33:00.000Z,2026-02-26T12:34:18.000Z,78.2,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,morning
+msn_3fe04de3,robot_02,site_warehouse_a,op_03,2026-02-28T01:54:00.000Z,2026-02-28T01:54:54.000Z,54.8,COMPLETED,,Go to the pallet near zone B,pallet,en,2,8,4,0,night
+msn_5dc57a90,robot_02,site_lab_c,op_03,2026-02-28T00:39:00.000Z,2026-02-28T00:40:59.000Z,119.9,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,night
+msn_4a3305d3,robot_01,site_staging_b,op_02,2026-02-28T13:39:00.000Z,2026-02-28T13:39:40.000Z,40.2,FAILED,TIMEOUT,Tìm thùng các-tông bên trái,box,vi,0,4,1,0,afternoon
+msn_20834a5a,robot_02,site_lab_c,op_03,2026-02-28T14:07:00.000Z,2026-02-28T14:07:53.000Z,53.2,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,2,afternoon
+msn_2690394d,robot_01,site_staging_b,op_02,2026-03-01T07:12:00.000Z,2026-03-01T07:12:54.000Z,54.4,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,1,7,3,0,morning
+msn_0f4f9e46,robot_02,site_lab_c,op_01,2026-03-02T03:38:00.000Z,2026-03-02T03:39:09.000Z,69.9,COMPLETED,,Find the plastic tote,tote,en,0,6,2,0,night
+msn_3ff80a33,robot_02,site_warehouse_a,op_04,2026-03-02T08:49:00.000Z,2026-03-02T08:50:42.000Z,102.2,COMPLETED,,Đi đến thùng màu cam,box,vi,1,7,3,0,morning
+msn_5dd5ec9d,robot_01,site_staging_b,op_05,2026-03-02T06:18:00.000Z,2026-03-02T06:19:09.000Z,69.4,FAILED,OPERATOR_CANCEL,Đến pallet gỗ phía trước,pallet,vi,0,4,1,0,morning
+msn_1a99316a,robot_02,site_staging_b,op_02,2026-03-03T19:19:00.000Z,2026-03-03T19:19:45.000Z,45.2,ABORTED,VLM_NO_RECOGNITION,Đến chỗ khay màu xám,tote,vi,0,4,1,0,afternoon
+msn_c8c447df,robot_01,site_warehouse_a,op_04,2026-03-04T01:56:00.000Z,2026-03-04T01:58:30.000Z,150.3,COMPLETED,,Tìm thùng phi màu xanh,barrel,vi,0,6,2,0,night
+msn_27cebc09,robot_01,site_warehouse_a,op_01,2026-03-04T13:14:00.000Z,2026-03-04T13:15:44.000Z,104.7,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,morning
+msn_8b21ddc0,robot_02,site_warehouse_a,op_05,2026-03-04T08:14:00.000Z,2026-03-04T08:14:37.000Z,37.2,FAILED,VLM_NO_RECOGNITION,Tìm khay nhựa ở góc phải,tote,vi,0,4,1,0,morning
+msn_b81174ce,robot_02,site_warehouse_a,op_01,2026-03-05T22:22:00.000Z,2026-03-05T22:23:22.000Z,82.9,COMPLETED,,Find the cardboard box near the wall,box,en,2,8,4,0,night
+msn_84b30df1,robot_02,site_staging_b,op_03,2026-03-05T10:45:00.000Z,2026-03-05T10:46:59.000Z,119.7,COMPLETED,,Find the cardboard box near the wall,box,en,3,9,5,1,morning
+msn_e25b4e0c,robot_02,site_lab_c,op_04,2026-03-06T13:09:00.000Z,2026-03-06T13:11:06.000Z,126.3,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,3,9,5,0,afternoon
+msn_11d33f0f,robot_02,site_warehouse_a,op_04,2026-03-06T15:19:00.000Z,2026-03-06T15:20:44.000Z,104.7,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,2,8,4,0,afternoon
+msn_5332b842,robot_01,site_warehouse_a,op_04,2026-03-07T23:43:00.000Z,2026-03-07T23:43:54.000Z,54.8,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,3,9,5,0,night
+msn_13b184f4,robot_01,site_lab_c,op_02,2026-03-07T07:21:00.000Z,2026-03-07T07:22:23.000Z,84.0,FAILED,STUCK_UNRECOVERED,Go to the grey tote,tote,en,0,4,1,0,morning
+msn_fb26cd1d,robot_01,site_warehouse_a,op_01,2026-03-08T16:07:00.000Z,2026-03-08T16:08:34.000Z,94.2,COMPLETED,,Đến chỗ khay màu xám,tote,vi,3,9,5,0,afternoon
+msn_fefd81a6,robot_02,site_lab_c,op_05,2026-03-08T13:02:00.000Z,2026-03-08T13:03:52.000Z,112.3,COMPLETED,,Find the plastic tote,tote,en,0,6,2,0,morning
+msn_a3b9a0a1,robot_01,site_staging_b,op_05,2026-03-09T20:38:00.000Z,2026-03-09T20:39:51.000Z,111.0,COMPLETED,,Find the barrel in corner,barrel,en,0,6,2,0,afternoon
+msn_f5ca7f15,robot_01,site_warehouse_a,op_01,2026-03-09T12:59:00.000Z,2026-03-09T13:00:09.000Z,69.2,COMPLETED,,Đi đến thùng màu cam,box,vi,2,8,4,0,morning
+msn_38b08d4e,robot_01,site_staging_b,op_04,2026-03-10T20:12:00.000Z,2026-03-10T20:14:18.000Z,138.3,COMPLETED,,Go to the grey tote,tote,en,0,6,2,0,afternoon
+msn_6c76788d,robot_02,site_warehouse_a,op_01,2026-03-10T09:54:00.000Z,2026-03-10T09:55:09.000Z,69.4,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,morning
+msn_e612de39,robot_02,site_staging_b,op_05,2026-03-12T02:04:00.000Z,2026-03-12T02:05:52.000Z,112.6,FAILED,VLM_NO_RECOGNITION,Đến chỗ khay màu xám,tote,vi,0,4,1,2,night
+msn_d332d29c,robot_02,site_warehouse_a,op_05,2026-03-11T07:57:00.000Z,2026-03-11T07:58:37.000Z,97.3,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,morning
+msn_be305202,robot_01,site_staging_b,op_05,2026-03-12T10:34:00.000Z,2026-03-12T10:37:06.000Z,186.1,TIMEOUT,STUCK_UNRECOVERED,Navigate to the wooden pallet,pallet,en,0,4,1,0,morning
+msn_51c3f161,robot_01,site_warehouse_a,op_02,2026-03-12T08:53:00.000Z,2026-03-12T08:54:33.000Z,93.8,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,0,morning
+msn_14dfae3d,robot_02,site_staging_b,op_03,2026-03-13T08:42:00.000Z,2026-03-13T08:43:30.000Z,90.3,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,0,morning
+msn_aa63a985,robot_02,site_warehouse_a,op_01,2026-03-13T17:10:00.000Z,2026-03-13T17:12:02.000Z,122.9,COMPLETED,,Tìm thùng phi màu xanh,barrel,vi,3,9,5,0,afternoon
+msn_3b1c7308,robot_01,site_staging_b,op_03,2026-03-14T06:14:00.000Z,2026-03-14T06:16:16.000Z,137.0,COMPLETED,,Find the cardboard box near the wall,box,en,3,9,5,0,morning
+msn_9f275a16,robot_02,site_lab_c,op_02,2026-03-14T18:13:00.000Z,2026-03-14T18:14:26.000Z,86.8,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,1,afternoon
+msn_001486c4,robot_02,site_warehouse_a,op_05,2026-03-15T09:28:00.000Z,2026-03-15T09:31:08.000Z,189.0,TIMEOUT,STUCK_UNRECOVERED,Đi đến thùng màu cam,box,vi,0,4,1,0,morning
+msn_b7cb30ec,robot_02,site_staging_b,op_04,2026-03-15T15:36:00.000Z,2026-03-15T15:36:50.000Z,50.6,FAILED,VLM_NO_RECOGNITION,Đến pallet gỗ phía trước,pallet,vi,0,4,1,0,afternoon
+msn_1e420b0e,robot_02,site_warehouse_a,op_04,2026-03-16T16:45:00.000Z,2026-03-16T16:45:30.000Z,30,COMPLETED,,Navigate to the wooden pallet,pallet,en,3,9,5,0,afternoon
+msn_edd3ae00,robot_02,site_staging_b,op_04,2026-03-17T00:27:00.000Z,2026-03-17T00:29:05.000Z,125.4,COMPLETED,,Đến chỗ khay màu xám,tote,vi,2,8,4,0,night
+msn_ece0117f,robot_02,site_staging_b,op_01,2026-03-17T22:28:00.000Z,2026-03-17T22:31:07.000Z,187.1,TIMEOUT,VLM_NO_RECOGNITION,Tìm thùng các-tông bên trái,box,vi,0,4,1,1,night
+msn_3ba00346,robot_02,site_lab_c,op_02,2026-03-17T16:08:00.000Z,2026-03-17T16:10:03.000Z,123.8,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,afternoon
+msn_79adea1e,robot_01,site_lab_c,op_03,2026-03-19T01:53:00.000Z,2026-03-19T01:54:19.000Z,79.9,FAILED,VLM_NO_RECOGNITION,Find the plastic tote,tote,en,0,4,1,1,night
+msn_aa51f2f9,robot_02,site_warehouse_a,op_04,2026-03-18T09:56:00.000Z,2026-03-18T09:57:22.000Z,82.8,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,morning
+msn_0064c2bf,robot_02,site_warehouse_a,op_02,2026-03-19T06:51:00.000Z,2026-03-19T06:51:55.000Z,55.4,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,morning
+msn_18cd9fdd,robot_01,site_warehouse_a,op_04,2026-03-19T10:19:00.000Z,2026-03-19T10:19:55.000Z,55.2,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,0,6,2,0,morning
+msn_27333d9e,robot_02,site_warehouse_a,op_03,2026-03-20T17:50:00.000Z,2026-03-20T17:51:40.000Z,100.4,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,afternoon
+msn_6997fac8,robot_02,site_staging_b,op_02,2026-03-20T20:23:00.000Z,2026-03-20T20:23:49.000Z,49.8,COMPLETED,,Go to the grey tote,tote,en,0,6,2,3,afternoon
+msn_b7155c1f,robot_01,site_staging_b,op_05,2026-03-21T14:24:00.000Z,2026-03-21T14:24:30.000Z,30,COMPLETED,,Đi đến thùng màu cam,box,vi,2,8,4,0,afternoon
+msn_9d8e4090,robot_01,site_warehouse_a,op_03,2026-03-21T12:11:00.000Z,2026-03-21T12:11:40.000Z,40.2,COMPLETED,,Tìm thùng phi màu xanh,barrel,vi,3,9,5,2,morning
+msn_429d7b1a,robot_01,site_warehouse_a,op_04,2026-03-22T07:57:00.000Z,2026-03-22T07:58:18.000Z,78.6,COMPLETED,,Navigate to the wooden pallet,pallet,en,3,9,5,0,morning
+msn_621f01c0,robot_02,site_lab_c,op_04,2026-03-22T18:06:00.000Z,2026-03-22T18:06:56.000Z,56.5,COMPLETED,,Đến chỗ khay màu xám,tote,vi,2,8,4,0,afternoon
+msn_abc3f8a0,robot_01,site_warehouse_a,op_01,2026-03-23T16:41:00.000Z,2026-03-23T16:42:52.000Z,112.5,FAILED,SAFETY_ABORT,Go to the grey tote,tote,en,0,4,1,0,afternoon
+msn_6a9c1acd,robot_01,site_warehouse_a,op_01,2026-03-23T12:11:00.000Z,2026-03-23T12:11:54.000Z,54.7,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,0,morning
+msn_709c9f6e,robot_01,site_warehouse_a,op_03,2026-03-24T15:19:00.000Z,2026-03-24T15:20:25.000Z,85.6,COMPLETED,,Go to the orange box,box,en,1,7,3,0,afternoon
+msn_a003e369,robot_01,site_warehouse_a,op_03,2026-03-24T17:05:00.000Z,2026-03-24T17:06:19.000Z,79.2,FAILED,TIMEOUT,Đến chỗ khay màu xám,tote,vi,0,4,1,0,afternoon
+msn_7d63fd9b,robot_01,site_warehouse_a,op_04,2026-03-25T11:19:00.000Z,2026-03-25T11:20:06.000Z,66.1,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,morning
+msn_b051827b,robot_01,site_lab_c,op_03,2026-03-25T17:56:00.000Z,2026-03-25T17:57:57.000Z,117.0,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,1,7,3,0,afternoon
+msn_31ac6494,robot_02,site_staging_b,op_03,2026-03-26T19:53:00.000Z,2026-03-26T19:54:06.000Z,66.7,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,0,6,2,0,afternoon
+msn_3201ef8c,robot_02,site_warehouse_a,op_02,2026-03-27T00:08:00.000Z,2026-03-27T00:09:52.000Z,112.7,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,night
+msn_7317eb8b,robot_02,site_warehouse_a,op_05,2026-03-27T12:43:00.000Z,2026-03-27T12:45:01.000Z,121.7,COMPLETED,,Find the plastic tote,tote,en,0,6,2,2,morning
+msn_34c75407,robot_01,site_staging_b,op_01,2026-03-27T10:49:00.000Z,2026-03-27T10:51:29.000Z,149.8,COMPLETED,,Go to the orange box,box,en,0,6,2,0,morning
+msn_42fa95e6,robot_01,site_warehouse_a,op_04,2026-03-28T20:02:00.000Z,2026-03-28T20:03:45.000Z,105.3,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,afternoon
+msn_4895425b,robot_02,site_warehouse_a,op_02,2026-03-28T16:48:00.000Z,2026-03-28T16:49:10.000Z,70.9,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,0,6,2,0,afternoon
+msn_dc09e79b,robot_02,site_staging_b,op_05,2026-03-30T03:40:00.000Z,2026-03-30T03:41:11.000Z,71.9,COMPLETED,,Đến chỗ khay màu xám,tote,vi,3,9,5,0,night
+msn_5c6bd1bc,robot_02,site_staging_b,op_03,2026-03-29T08:49:00.000Z,2026-03-29T08:50:23.000Z,83.8,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,morning
+msn_ad4a4db4,robot_01,site_staging_b,op_05,2026-03-31T04:41:00.000Z,2026-03-31T04:42:38.000Z,98.5,FAILED,TIMEOUT,Find the cardboard box near the wall,box,en,0,4,1,0,night
+msn_4c6924dd,robot_01,site_lab_c,op_02,2026-03-30T19:35:00.000Z,2026-03-30T19:36:36.000Z,96.1,COMPLETED,,Go to the orange box,box,en,0,6,2,0,afternoon
+msn_60add245,robot_01,site_staging_b,op_01,2026-03-31T21:47:00.000Z,2026-03-31T21:47:50.000Z,50.1,FAILED,STUCK_UNRECOVERED,Find the plastic tote,tote,en,0,4,1,0,night
+msn_5863d286,robot_01,site_warehouse_a,op_03,2026-03-31T13:27:00.000Z,2026-03-31T13:28:25.000Z,85.3,COMPLETED,,Go to the pallet near zone B,pallet,en,1,7,3,0,morning
+msn_f0a045f4,robot_01,site_staging_b,op_04,2026-04-01T17:45:00.000Z,2026-04-01T17:47:02.000Z,122.6,COMPLETED,,Find the cardboard box near the wall,box,en,3,9,5,0,afternoon
+msn_bdf59131,robot_01,site_staging_b,op_03,2026-04-01T13:53:00.000Z,2026-04-01T13:54:05.000Z,65.5,COMPLETED,,Đi đến thùng màu cam,box,vi,2,8,4,0,afternoon
+msn_0823c1c2,robot_01,site_warehouse_a,op_01,2026-04-02T13:20:00.000Z,2026-04-02T13:22:04.000Z,124.2,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,afternoon
+msn_91798d45,robot_01,site_warehouse_a,op_03,2026-04-03T01:16:00.000Z,2026-04-03T01:17:14.000Z,74.6,COMPLETED,,Go to the grey tote,tote,en,1,7,3,0,night
+msn_e4cfabb9,robot_02,site_staging_b,op_04,2026-04-03T09:49:00.000Z,2026-04-03T09:50:18.000Z,78.5,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,morning
+msn_ae218722,robot_01,site_lab_c,op_01,2026-04-04T02:41:00.000Z,2026-04-04T02:41:49.000Z,49.6,FAILED,TIMEOUT,Đến pallet gỗ phía trước,pallet,vi,0,4,1,0,night
+msn_da36aee5,robot_02,site_staging_b,op_01,2026-04-04T20:02:00.000Z,2026-04-04T20:04:06.000Z,126.3,COMPLETED,,Go to the blue barrel,barrel,en,0,6,2,0,afternoon
+msn_feda44e0,robot_02,site_staging_b,op_04,2026-04-04T10:35:00.000Z,2026-04-04T10:38:19.000Z,199.1,TIMEOUT,TIMEOUT,Đi đến thùng màu cam,box,vi,0,4,1,0,morning
+msn_773981ad,robot_02,site_lab_c,op_03,2026-04-05T19:25:00.000Z,2026-04-05T19:26:14.000Z,74.0,FAILED,VLM_NO_RECOGNITION,Đến pallet gỗ phía trước,pallet,vi,0,4,1,3,afternoon
+msn_7f99b668,robot_01,site_warehouse_a,op_03,2026-04-05T12:56:00.000Z,2026-04-05T12:57:38.000Z,98.6,COMPLETED,,Find the cardboard box near the wall,box,en,1,7,3,0,morning
+msn_33780995,robot_01,site_staging_b,op_02,2026-04-06T10:14:00.000Z,2026-04-06T10:15:57.000Z,117.9,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,3,morning
+msn_2a40074f,robot_01,site_staging_b,op_02,2026-04-06T17:14:00.000Z,2026-04-06T17:16:18.000Z,138.1,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,1,afternoon
+msn_e7f779eb,robot_02,site_staging_b,op_04,2026-04-07T09:19:00.000Z,2026-04-07T09:20:48.000Z,108.4,COMPLETED,,Go to the blue barrel,barrel,en,1,7,3,0,morning
+msn_575ef653,robot_02,site_lab_c,op_02,2026-04-07T23:20:00.000Z,2026-04-07T23:21:33.000Z,93.6,COMPLETED,,Đến chỗ khay màu xám,tote,vi,1,7,3,0,night
+msn_e82d5809,robot_01,site_lab_c,op_03,2026-04-09T03:40:00.000Z,2026-04-09T03:41:53.000Z,113.4,COMPLETED,,Tìm thùng phi màu xanh,barrel,vi,1,7,3,0,night
+msn_2a47ee14,robot_02,site_warehouse_a,op_03,2026-04-09T01:04:00.000Z,2026-04-09T01:06:26.000Z,146.1,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,3,9,5,0,night
+msn_5191a89b,robot_02,site_warehouse_a,op_05,2026-04-10T01:03:00.000Z,2026-04-10T01:05:21.000Z,141.6,FAILED,VLM_NO_RECOGNITION,Go to the blue barrel,barrel,en,0,4,1,2,night
+msn_c376d49b,robot_02,site_warehouse_a,op_05,2026-04-09T15:13:00.000Z,2026-04-09T15:14:18.000Z,78.6,COMPLETED,,Go to the orange box,box,en,2,8,4,0,afternoon
+msn_a52fa645,robot_01,site_staging_b,op_03,2026-04-10T19:26:00.000Z,2026-04-10T19:29:12.000Z,192.8,TIMEOUT,OPERATOR_CANCEL,Navigate to the wooden pallet,pallet,en,0,4,1,0,afternoon
+msn_1b7afd28,robot_02,site_warehouse_a,op_05,2026-04-10T19:38:00.000Z,2026-04-10T19:40:09.000Z,129.2,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,afternoon
+msn_07b89145,robot_02,site_lab_c,op_02,2026-04-11T22:18:00.000Z,2026-04-11T22:18:52.000Z,53.0,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,night
+msn_654b1192,robot_02,site_warehouse_a,op_04,2026-04-11T09:20:00.000Z,2026-04-11T09:21:05.000Z,65.2,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,morning
+msn_094bf828,robot_02,site_warehouse_a,op_03,2026-04-12T12:54:00.000Z,2026-04-12T12:54:59.000Z,59.2,COMPLETED,,Go to the orange box,box,en,0,6,2,3,morning
+msn_cd458eac,robot_02,site_warehouse_a,op_05,2026-04-12T18:51:00.000Z,2026-04-12T18:51:50.000Z,50.1,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,3,9,5,0,afternoon
+msn_efa77f4e,robot_01,site_lab_c,op_02,2026-04-13T19:45:00.000Z,2026-04-13T19:46:27.000Z,87.7,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,afternoon
+msn_5bb03203,robot_01,site_lab_c,op_04,2026-04-13T16:38:00.000Z,2026-04-13T16:39:27.000Z,87.9,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,afternoon
+msn_631c49e8,robot_01,site_lab_c,op_04,2026-04-14T10:01:00.000Z,2026-04-14T10:02:58.000Z,118.8,COMPLETED,,Go to the orange box,box,en,3,9,5,2,morning
+msn_e41e0114,robot_01,site_warehouse_a,op_05,2026-04-14T09:23:00.000Z,2026-04-14T09:24:43.000Z,103.4,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,0,6,2,0,morning
+msn_4a0c9856,robot_01,site_warehouse_a,op_01,2026-04-15T06:31:00.000Z,2026-04-15T06:32:39.000Z,100.0,COMPLETED,,Find the plastic tote,tote,en,0,6,2,0,morning
+msn_c1e694f8,robot_02,site_staging_b,op_04,2026-04-15T23:32:00.000Z,2026-04-15T23:34:30.000Z,150.2,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,1,night
+msn_3fcb3715,robot_02,site_warehouse_a,op_04,2026-04-16T17:13:00.000Z,2026-04-16T17:14:25.000Z,85.9,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,afternoon
+msn_ea1ecd33,robot_02,site_warehouse_a,op_02,2026-04-16T19:18:00.000Z,2026-04-16T19:18:42.000Z,42.3,FAILED,OPERATOR_CANCEL,Đến chỗ khay màu xám,tote,vi,0,4,1,2,afternoon
+msn_d566f2fa,robot_02,site_lab_c,op_02,2026-04-17T08:21:00.000Z,2026-04-17T08:22:59.000Z,119.7,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,morning
+msn_ea1a2b3a,robot_01,site_warehouse_a,op_05,2026-04-17T11:23:00.000Z,2026-04-17T11:24:48.000Z,108.8,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,1,7,3,0,morning
+msn_95289cb7,robot_02,site_lab_c,op_02,2026-04-18T08:24:00.000Z,2026-04-18T08:25:31.000Z,91.5,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,morning
+msn_bc9f2dca,robot_02,site_staging_b,op_01,2026-04-18T18:57:00.000Z,2026-04-18T18:58:21.000Z,81.1,COMPLETED,,Navigate to the wooden pallet,pallet,en,2,8,4,0,afternoon
+msn_d92f3a64,robot_01,site_staging_b,op_03,2026-04-19T13:43:00.000Z,2026-04-19T13:46:01.000Z,181.8,TIMEOUT,VLM_NO_RECOGNITION,Đi đến thùng màu cam,box,vi,0,4,1,0,afternoon
+msn_223376ad,robot_01,site_warehouse_a,op_02,2026-04-19T08:57:00.000Z,2026-04-19T08:58:04.000Z,64.2,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,morning
+msn_2aaed29e,robot_02,site_lab_c,op_02,2026-04-21T02:56:00.000Z,2026-04-21T02:56:35.000Z,35.1,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,0,6,2,0,night
+msn_021a4972,robot_02,site_lab_c,op_04,2026-04-20T13:31:00.000Z,2026-04-20T13:32:26.000Z,86.3,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,2,8,4,0,afternoon
+msn_62175ed1,robot_01,site_lab_c,op_01,2026-04-21T22:01:00.000Z,2026-04-21T22:02:45.000Z,105.4,COMPLETED,,Đi đến thùng màu cam,box,vi,3,9,5,0,night
+msn_5b2b22be,robot_01,site_staging_b,op_01,2026-04-21T21:28:00.000Z,2026-04-21T21:30:00.000Z,120.4,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,1,7,3,0,night
+msn_d50f99c3,robot_02,site_warehouse_a,op_05,2026-04-22T19:05:00.000Z,2026-04-22T19:06:42.000Z,102.5,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,0,6,2,0,afternoon
+msn_6db827c7,robot_02,site_warehouse_a,op_03,2026-04-22T19:29:00.000Z,2026-04-22T19:30:49.000Z,109.2,COMPLETED,,Find the cardboard box near the wall,box,en,3,9,5,0,afternoon
+msn_7e3dda98,robot_02,site_staging_b,op_02,2026-04-23T10:43:00.000Z,2026-04-23T10:44:16.000Z,76.4,COMPLETED,,Go to the grey tote,tote,en,0,6,2,0,morning
+msn_aff743d9,robot_01,site_staging_b,op_05,2026-04-23T08:20:00.000Z,2026-04-23T08:21:28.000Z,88.6,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,0,6,2,1,morning
+msn_87652cfb,robot_01,site_lab_c,op_05,2026-04-24T18:38:00.000Z,2026-04-24T18:40:10.000Z,130.7,COMPLETED,,Đến chỗ khay màu xám,tote,vi,1,7,3,0,afternoon
+msn_4696f3a0,robot_01,site_warehouse_a,op_05,2026-04-24T15:37:00.000Z,2026-04-24T15:37:57.000Z,57.6,FAILED,VLM_NO_RECOGNITION,Đi đến thùng màu cam,box,vi,0,4,1,0,afternoon
+msn_c1cb1050,robot_01,site_lab_c,op_03,2026-04-25T15:31:00.000Z,2026-04-25T15:32:53.000Z,113.1,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,afternoon
+msn_181683e1,robot_01,site_warehouse_a,op_04,2026-04-25T13:03:00.000Z,2026-04-25T13:03:58.000Z,58.1,ABORTED,VLM_NO_RECOGNITION,Tìm thùng các-tông bên trái,box,vi,0,4,1,0,afternoon
+msn_0ab4df92,robot_01,site_warehouse_a,op_02,2026-04-26T18:32:00.000Z,2026-04-26T18:35:11.000Z,191.1,TIMEOUT,VLM_NO_RECOGNITION,Đi đến thùng màu cam,box,vi,0,4,1,0,afternoon
+msn_fbb66e1b,robot_01,site_warehouse_a,op_02,2026-04-26T16:11:00.000Z,2026-04-26T16:12:54.000Z,114.3,FAILED,TIMEOUT,Go to the pallet near zone B,pallet,en,0,4,1,0,afternoon
+msn_c3c58fda,robot_02,site_lab_c,op_04,2026-04-27T11:13:00.000Z,2026-04-27T11:14:10.000Z,70.3,COMPLETED,,Go to the orange box,box,en,0,6,2,0,morning
+msn_2624d971,robot_01,site_lab_c,op_03,2026-04-27T11:13:00.000Z,2026-04-27T11:14:28.000Z,88.8,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,morning
+msn_37615215,robot_01,site_staging_b,op_01,2026-04-28T17:17:00.000Z,2026-04-28T17:18:46.000Z,106.2,COMPLETED,,Tìm khay nhựa ở góc phải,tote,vi,0,6,2,0,afternoon
+msn_ad071a7a,robot_01,site_lab_c,op_03,2026-04-28T13:41:00.000Z,2026-04-28T13:42:19.000Z,79.5,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,afternoon
+msn_1311e990,robot_02,site_warehouse_a,op_02,2026-04-30T04:43:00.000Z,2026-04-30T04:44:17.000Z,78.0,FAILED,VLM_NO_RECOGNITION,Go to the grey tote,tote,en,0,4,1,0,night
+msn_2a680dc5,robot_02,site_lab_c,op_05,2026-04-29T19:05:00.000Z,2026-04-29T19:07:07.000Z,127.2,COMPLETED,,Find the barrel in corner,barrel,en,1,7,3,0,afternoon
+msn_ead6e520,robot_01,site_lab_c,op_01,2026-04-30T22:31:00.000Z,2026-04-30T22:31:50.000Z,50.5,COMPLETED,,Go to the grey tote,tote,en,0,6,2,1,night
+msn_5c6f2486,robot_02,site_staging_b,op_04,2026-04-30T18:01:00.000Z,2026-04-30T18:04:11.000Z,191.7,TIMEOUT,STUCK_UNRECOVERED,Navigate to the wooden pallet,pallet,en,0,4,1,0,afternoon
+msn_2735ea09,robot_02,site_warehouse_a,op_05,2026-05-01T11:15:00.000Z,2026-05-01T11:16:46.000Z,106.3,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,1,morning
+msn_c57532a2,robot_02,site_staging_b,op_04,2026-05-01T22:12:00.000Z,2026-05-01T22:13:00.000Z,60.9,FAILED,VLM_NO_RECOGNITION,Tìm thùng các-tông bên trái,box,vi,0,4,1,0,night
+msn_650d6177,robot_02,site_staging_b,op_03,2026-05-02T13:45:00.000Z,2026-05-02T13:45:53.000Z,53.9,COMPLETED,,Find the cardboard box near the wall,box,en,1,7,3,0,afternoon
+msn_36043e3a,robot_02,site_staging_b,op_02,2026-05-02T06:07:00.000Z,2026-05-02T06:08:38.000Z,98.7,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,2,8,4,0,morning
+msn_6b76a3ed,robot_01,site_staging_b,op_01,2026-05-03T13:38:00.000Z,2026-05-03T13:39:34.000Z,94.6,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,morning
+msn_56acab25,robot_01,site_warehouse_a,op_03,2026-05-04T04:24:00.000Z,2026-05-04T04:24:23.000Z,23.5,FAILED,STUCK_UNRECOVERED,Find the cardboard box near the wall,box,en,0,4,1,0,night
+msn_f2ecb08a,robot_01,site_staging_b,op_05,2026-05-04T12:42:00.000Z,2026-05-04T12:45:13.000Z,193.7,TIMEOUT,VLM_NO_RECOGNITION,Đến pallet gỗ phía trước,pallet,vi,0,4,1,0,morning
+msn_750dfa5e,robot_01,site_warehouse_a,op_03,2026-05-04T20:23:00.000Z,2026-05-04T20:24:05.000Z,66.0,COMPLETED,,Go to the pallet near zone B,pallet,en,2,8,4,0,afternoon
+msn_3f4c18c6,robot_02,site_warehouse_a,op_02,2026-05-05T07:59:00.000Z,2026-05-05T08:01:32.000Z,152.8,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,morning
+msn_51e51d33,robot_02,site_warehouse_a,op_02,2026-05-05T17:51:00.000Z,2026-05-05T17:52:17.000Z,77.2,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,afternoon
+msn_f23145d1,robot_02,site_warehouse_a,op_03,2026-05-06T10:13:00.000Z,2026-05-06T10:13:55.000Z,55.3,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,morning
+msn_e5dfecd3,robot_01,site_warehouse_a,op_04,2026-05-06T14:28:00.000Z,2026-05-06T14:30:13.000Z,133.4,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,afternoon
+msn_3ea84d43,robot_01,site_warehouse_a,op_03,2026-05-07T22:39:00.000Z,2026-05-07T22:40:19.000Z,79.2,COMPLETED,,Go to the grey tote,tote,en,1,7,3,0,night
+msn_6ccef26a,robot_01,site_warehouse_a,op_05,2026-05-07T18:46:00.000Z,2026-05-07T18:47:12.000Z,72.1,COMPLETED,,Tìm thùng phi màu xanh,barrel,vi,1,7,3,0,afternoon
+msn_ee356f69,robot_02,site_lab_c,op_04,2026-05-08T19:35:00.000Z,2026-05-08T19:36:09.000Z,69.7,FAILED,OPERATOR_CANCEL,Go to the grey tote,tote,en,0,4,1,0,afternoon
+msn_129134e5,robot_01,site_warehouse_a,op_02,2026-05-08T13:12:00.000Z,2026-05-08T13:12:54.000Z,54.2,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,2,8,4,0,morning
+msn_0014a369,robot_01,site_warehouse_a,op_03,2026-05-09T23:00:00.000Z,2026-05-09T23:01:11.000Z,71.3,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,night
+msn_14023145,robot_02,site_warehouse_a,op_03,2026-05-09T08:59:00.000Z,2026-05-09T09:00:32.000Z,92.3,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,2,morning
+msn_4131edf6,robot_02,site_staging_b,op_03,2026-05-11T04:16:00.000Z,2026-05-11T04:17:33.000Z,93.5,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,night
+msn_dbb42db3,robot_01,site_warehouse_a,op_03,2026-05-11T00:56:00.000Z,2026-05-11T00:57:05.000Z,65.1,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,night
+msn_963d1372,robot_01,site_warehouse_a,op_05,2026-05-11T19:37:00.000Z,2026-05-11T19:38:46.000Z,106.6,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,afternoon
+msn_62446be4,robot_02,site_staging_b,op_05,2026-05-12T02:43:00.000Z,2026-05-12T02:44:33.000Z,93.7,FAILED,VLM_NO_RECOGNITION,Tìm thùng các-tông bên trái,box,vi,0,4,1,0,night
+msn_13ee0bf7,robot_02,site_warehouse_a,op_04,2026-05-12T13:38:00.000Z,2026-05-12T13:39:00.000Z,60.4,COMPLETED,,Go to the pallet near zone B,pallet,en,2,8,4,0,morning
+msn_4def4b7e,robot_01,site_lab_c,op_04,2026-05-13T01:59:00.000Z,2026-05-13T02:00:12.000Z,72.7,COMPLETED,,Go to the grey tote,tote,en,1,7,3,2,night
+msn_073f20d1,robot_02,site_staging_b,op_05,2026-05-13T06:06:00.000Z,2026-05-13T06:07:13.000Z,73.7,COMPLETED,,Tìm thùng phi màu xanh,barrel,vi,0,6,2,0,morning
+msn_552a07a6,robot_02,site_lab_c,op_02,2026-05-13T22:30:00.000Z,2026-05-13T22:31:33.000Z,93.4,COMPLETED,,Find the barrel in corner,barrel,en,0,6,2,0,night
+msn_9396d388,robot_02,site_staging_b,op_04,2026-05-14T12:01:00.000Z,2026-05-14T12:01:53.000Z,53.8,FAILED,TIMEOUT,Find the plastic tote,tote,en,0,4,1,1,morning
+msn_939806b7,robot_01,site_staging_b,op_01,2026-05-14T15:23:00.000Z,2026-05-14T15:24:41.000Z,102.0,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,afternoon
+msn_cece37c2,robot_02,site_staging_b,op_02,2026-05-15T09:34:00.000Z,2026-05-15T09:37:01.000Z,181.3,TIMEOUT,VLM_NO_RECOGNITION,Find the barrel in corner,barrel,en,0,4,1,0,morning
+msn_c40f6f18,robot_01,site_staging_b,op_05,2026-05-16T00:10:00.000Z,2026-05-16T00:13:18.000Z,198.7,TIMEOUT,OPERATOR_CANCEL,Đến chỗ khay màu xám,tote,vi,0,4,1,0,night
+msn_23d32e6e,robot_02,site_warehouse_a,op_04,2026-05-16T13:20:00.000Z,2026-05-16T13:21:34.000Z,94.7,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,afternoon
+msn_7b4543ec,robot_02,site_warehouse_a,op_01,2026-05-16T12:09:00.000Z,2026-05-16T12:10:54.000Z,114.7,FAILED,STUCK_UNRECOVERED,Đến chỗ khay màu xám,tote,vi,0,4,1,0,morning
+msn_c8cfda79,robot_01,site_staging_b,op_05,2026-05-17T23:36:00.000Z,2026-05-17T23:37:53.000Z,113.2,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,night
+msn_4fed1f64,robot_02,site_lab_c,op_02,2026-05-17T13:02:00.000Z,2026-05-17T13:04:13.000Z,133.9,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,0,morning
+msn_1c5707d5,robot_01,site_warehouse_a,op_05,2026-05-18T09:31:00.000Z,2026-05-18T09:32:08.000Z,68.7,COMPLETED,,Find the cardboard box near the wall,box,en,0,6,2,0,morning
+msn_f78cc1fc,robot_01,site_staging_b,op_01,2026-05-18T06:14:00.000Z,2026-05-18T06:15:46.000Z,106.9,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,morning
+msn_a12dd068,robot_02,site_warehouse_a,op_02,2026-05-19T08:13:00.000Z,2026-05-19T08:14:11.000Z,71.7,COMPLETED,,Go to the pallet near zone B,pallet,en,1,7,3,0,morning
+msn_5aee6c26,robot_01,site_staging_b,op_01,2026-05-19T08:01:00.000Z,2026-05-19T08:02:13.000Z,73.2,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,morning
+msn_093b8384,robot_01,site_warehouse_a,op_04,2026-05-20T13:33:00.000Z,2026-05-20T13:34:52.000Z,112.4,COMPLETED,,Find the cardboard box near the wall,box,en,2,8,4,0,morning
+msn_b1702b45,robot_01,site_warehouse_a,op_03,2026-05-20T20:45:00.000Z,2026-05-20T20:46:19.000Z,79.9,COMPLETED,,Go to the orange box,box,en,3,9,5,0,afternoon
+msn_6323cfb6,robot_01,site_lab_c,op_02,2026-05-21T17:12:00.000Z,2026-05-21T17:13:40.000Z,100.4,COMPLETED,,Đi đến thùng màu cam,box,vi,2,8,4,2,afternoon
+msn_dd259ba6,robot_02,site_warehouse_a,op_01,2026-05-21T20:17:00.000Z,2026-05-21T20:18:17.000Z,78.0,COMPLETED,,Đi đến thùng màu cam,box,vi,3,9,5,0,afternoon
+msn_7cd4bb05,robot_02,site_warehouse_a,op_03,2026-05-22T15:39:00.000Z,2026-05-22T15:40:35.000Z,96.0,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,afternoon
+msn_cb0180d4,robot_01,site_staging_b,op_03,2026-05-23T02:03:00.000Z,2026-05-23T02:04:54.000Z,114.8,COMPLETED,,Go to the blue barrel,barrel,en,3,9,5,0,night
+msn_7d73e9e1,robot_01,site_staging_b,op_05,2026-05-23T10:52:00.000Z,2026-05-23T10:54:04.000Z,124.6,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,morning
+msn_8c2db019,robot_02,site_lab_c,op_04,2026-05-23T06:16:00.000Z,2026-05-23T06:17:42.000Z,102.6,COMPLETED,,Find the plastic tote,tote,en,0,6,2,0,morning
+msn_1eef1ff6,robot_02,site_warehouse_a,op_03,2026-05-24T23:23:00.000Z,2026-05-24T23:25:10.000Z,130.4,COMPLETED,,Go to the orange box,box,en,3,9,5,0,night
+msn_cb2f6cd3,robot_02,site_staging_b,op_03,2026-05-24T18:02:00.000Z,2026-05-24T18:04:18.000Z,138.4,COMPLETED,,Go to the orange box,box,en,0,6,2,0,afternoon
+msn_f728736e,robot_01,site_staging_b,op_05,2026-05-25T07:40:00.000Z,2026-05-25T07:40:19.000Z,19.7,FAILED,STUCK_UNRECOVERED,Go to the orange box,box,en,0,4,1,1,morning
+msn_6501542f,robot_01,site_lab_c,op_03,2026-05-25T12:07:00.000Z,2026-05-25T12:08:11.000Z,71.3,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,0,morning
+msn_ea1c8c0b,robot_02,site_warehouse_a,op_04,2026-05-26T14:34:00.000Z,2026-05-26T14:35:51.000Z,111.6,COMPLETED,,Find the cardboard box near the wall,box,en,1,7,3,0,afternoon
+msn_6ee46212,robot_01,site_staging_b,op_01,2026-05-27T03:27:00.000Z,2026-05-27T03:29:11.000Z,131.7,COMPLETED,,Tìm thùng các-tông bên trái,box,vi,0,6,2,0,night
+msn_18f65b3a,robot_01,site_staging_b,op_03,2026-05-27T23:27:00.000Z,2026-05-27T23:27:43.000Z,43.5,FAILED,VLM_NO_RECOGNITION,Navigate to the wooden pallet,pallet,en,0,4,1,0,night
+msn_bfcf63b7,robot_01,site_warehouse_a,op_01,2026-05-27T23:26:00.000Z,2026-05-27T23:26:30.000Z,30,COMPLETED,,Đến chỗ khay màu xám,tote,vi,0,6,2,0,night
+msn_5db91895,robot_02,site_lab_c,op_05,2026-05-28T19:55:00.000Z,2026-05-28T19:56:18.000Z,78.5,COMPLETED,,Find the plastic tote,tote,en,0,6,2,0,afternoon
+msn_fabc0987,robot_01,site_warehouse_a,op_04,2026-05-29T03:36:00.000Z,2026-05-29T03:38:18.000Z,138.7,COMPLETED,,Find the plastic tote,tote,en,0,6,2,0,night
+msn_99626d1b,robot_01,site_lab_c,op_05,2026-05-29T17:52:00.000Z,2026-05-29T17:54:00.000Z,121.0,COMPLETED,,Find the barrel in corner,barrel,en,0,6,2,0,afternoon
+msn_2b697993,robot_01,site_lab_c,op_05,2026-05-29T08:49:00.000Z,2026-05-29T08:52:03.000Z,183.8,TIMEOUT,VLM_NO_RECOGNITION,Go to the orange box,box,en,0,4,1,0,morning
+msn_21593c27,robot_02,site_lab_c,op_02,2026-05-30T19:38:00.000Z,2026-05-30T19:39:01.000Z,61.4,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,afternoon
+msn_e2e778bb,robot_02,site_staging_b,op_04,2026-05-30T16:55:00.000Z,2026-05-30T16:55:17.000Z,17.3,FAILED,VLM_NO_RECOGNITION,Đến chỗ khay màu xám,tote,vi,0,4,1,0,afternoon
+msn_382b0066,robot_02,site_lab_c,op_05,2026-05-31T20:46:00.000Z,2026-05-31T20:47:43.000Z,103.5,COMPLETED,,Tìm thùng phi màu xanh,barrel,vi,0,6,2,3,afternoon
+msn_a20e5787,robot_02,site_warehouse_a,op_01,2026-05-31T13:04:00.000Z,2026-05-31T13:05:08.000Z,68.4,FAILED,VLM_NO_RECOGNITION,Tìm khay nhựa ở góc phải,tote,vi,0,4,1,0,morning
+msn_53b6296c,robot_01,site_warehouse_a,op_05,2026-06-01T15:58:00.000Z,2026-06-01T15:59:09.000Z,69.4,COMPLETED,,Go to the pallet near zone B,pallet,en,0,6,2,0,afternoon
+msn_58060d5a,robot_02,site_warehouse_a,op_04,2026-06-01T23:34:00.000Z,2026-06-01T23:35:34.000Z,94.5,FAILED,TIMEOUT,Find the cardboard box near the wall,box,en,0,4,1,0,night
+msn_ce04eb73,robot_01,site_warehouse_a,op_03,2026-06-02T06:24:00.000Z,2026-06-02T06:25:09.000Z,69.5,COMPLETED,,Đến pallet gỗ phía trước,pallet,vi,2,8,4,0,morning
+msn_a0c2ad49,robot_01,site_staging_b,op_05,2026-06-02T06:38:00.000Z,2026-06-02T06:39:32.000Z,92.5,COMPLETED,,Go to the grey tote,tote,en,1,7,3,0,morning
+msn_91603685,robot_01,site_lab_c,op_04,2026-06-03T17:24:00.000Z,2026-06-03T17:25:06.000Z,67.0,COMPLETED,,Find the cardboard box near the wall,box,en,3,9,5,0,afternoon
+msn_c3763c14,robot_02,site_warehouse_a,op_05,2026-06-03T20:37:00.000Z,2026-06-03T20:39:15.000Z,135.5,COMPLETED,,Go to the orange box,box,en,1,7,3,0,afternoon
+msn_cf183e9a,robot_01,site_warehouse_a,op_03,2026-06-05T00:55:00.000Z,2026-06-05T00:57:16.000Z,136.4,COMPLETED,,Go to the grey tote,tote,en,3,9,5,0,night
+msn_bd169cdf,robot_01,site_warehouse_a,op_02,2026-06-04T07:13:00.000Z,2026-06-04T07:14:57.000Z,117.3,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,morning
+msn_9d246bcc,robot_01,site_staging_b,op_03,2026-06-06T04:35:00.000Z,2026-06-06T04:36:20.000Z,80.8,COMPLETED,,Navigate to the wooden pallet,pallet,en,0,6,2,0,night
+msn_8176a1a0,robot_02,site_staging_b,op_02,2026-06-05T18:47:00.000Z,2026-06-05T18:50:14.000Z,194.3,TIMEOUT,VLM_NO_RECOGNITION,Find the cardboard box near the wall,box,en,0,4,1,0,afternoon
+msn_6755cf3d,robot_01,site_staging_b,op_03,2026-06-06T10:23:00.000Z,2026-06-06T10:25:14.000Z,134.2,FAILED,OPERATOR_CANCEL,Đến pallet gỗ phía trước,pallet,vi,0,4,1,0,morning
+msn_6c7aa211,robot_02,site_warehouse_a,op_03,2026-06-07T03:24:00.000Z,2026-06-07T03:25:41.000Z,101.0,FAILED,STUCK_UNRECOVERED,Find the barrel in corner,barrel,en,0,4,1,0,night
+msn_a5d5f6cc,robot_01,site_staging_b,op_01,2026-06-07T23:45:00.000Z,2026-06-07T23:46:17.000Z,77.1,COMPLETED,,Đi đến thùng màu cam,box,vi,0,6,2,0,night
+msn_e1f9d472,robot_02,site_staging_b,op_03,2026-06-07T08:57:00.000Z,2026-06-07T08:58:32.000Z,92.5,COMPLETED,,Go to the orange box,box,en,3,9,5,0,morning
