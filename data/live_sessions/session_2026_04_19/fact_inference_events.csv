@@ -1,0 +1,7 @@
+event_id,mission_id,robot_id,timestamp,duration_ms,target_found,confidence,retry_number,gpu_temp_c,gpu_memory_mb,outcome
+evt_308d8478,dac0a979-49d5-4dc6-ad6d-b007d216c2d3,walle3,2026-04-19T10:28:40.368Z,48914.4,,0.0,0,,,SUCCESS
+evt_45b79de2,44143a8e-1abf-4ae3-b330-c77f28b56a28,walle3,2026-04-19T10:29:21.530Z,41058.7,,0.0,0,,,SUCCESS
+evt_abe8b632,44143a8e-1abf-4ae3-b330-c77f28b56a28,walle3,2026-04-19T10:29:59.876Z,38240.9,,0.0,1,,,SUCCESS
+evt_c85c7063,44143a8e-1abf-4ae3-b330-c77f28b56a28,walle3,2026-04-19T10:31:02.973Z,62993.8,,0.0,2,,,SUCCESS
+evt_637f56ad,44143a8e-1abf-4ae3-b330-c77f28b56a28,walle3,2026-04-19T10:32:09.357Z,66276.2,,0.0,3,,,SUCCESS
+evt_0946d424,,walle3,2026-04-19T10:33:36.412Z,50125.5,,0.0,0,,,SUCCESS

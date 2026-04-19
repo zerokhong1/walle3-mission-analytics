@@ -1,27 +1,35 @@
 #!/usr/bin/env python3
-"""
-mission_logger_node.py – WallE3 Mission Analytics Logger
-ROS 2 node stub that subscribes to analytics topics and writes event logs.
+"""mission_logger_node.py — WallE3 Mission Analytics Logger (schema v1.0)
 
-Deploy: copy to walle_ws/src/walle_demo/ and add to setup.py entry_points.
+Subscribes to event contract v1.0 topics from walle3-vlm and writes CSV logs
+compatible with the walle3-mission-analytics data model.
+
+Deploy: copy to walle_ws/src/walle_demo/walle_demo/ and add to setup.py entry_points.
 Usage:  ros2 run walle_demo mission_logger_node
 
-Parameters (set via ros2 param or launch file):
-  log_dir           (str)  : directory to write CSV logs (default: ~/walle_logs)
-  flush_interval_s  (int)  : seconds between CSV flushes (default: 30)
-  robot_id          (str)  : robot identifier (default: robot_01)
-  site_id           (str)  : site identifier (default: site_warehouse_a)
+Parameters (ros2 param or launch file):
+  log_dir           (str) : directory for CSV output  (default: ~/walle_logs)
+  flush_interval_s  (int) : seconds between flushes   (default: 30)
+  robot_id          (str) : robot identifier           (default: walle3)
+  site_id           (str) : site identifier            (default: default)
+
+Event contract v1.0 topics consumed:
+  /mission/started      JSON: {mission_id, mission_type, user_command, timestamp, robot_id, site_id, schema_version}
+  /mission/completed    JSON: {mission_id, success, duration_s, intervention_count, reason}
+  /planner/state        plain string: IDLE|PLANNING|SEARCHING|APPROACHING|CONFIRMING|COMPLETED
+  /controller/mode      plain string: VLM_TASK|CAM_AVOID|LIDAR_AVOID|WANDER|EMERGENCY_STOP
+  /safety/event         JSON: {event_type, severity, timestamp}
+  /inference/event      JSON: {model, latency_ms, input_tokens, output_valid, confidence}
 """
 
-import os
 import csv
 import json
-import uuid
-import time
+import os
 import threading
+import time
+import uuid
 from datetime import datetime, timezone
 
-# ── Conditional ROS 2 import (graceful degradation for offline use) ──
 try:
     import rclpy
     from rclpy.node import Node
@@ -29,55 +37,53 @@ try:
     ROS2_AVAILABLE = True
 except ImportError:
     ROS2_AVAILABLE = False
-    print("WARNING: rclpy not available. Running in STUB mode (no actual subscription).")
+    print("WARNING: rclpy not available. Running in STUB mode.")
 
 
-# ─────────────────────────────────────────────────────────────
-# HELPERS
-# ─────────────────────────────────────────────────────────────
+# ── Helpers ────────────────────────────────────────────────────────────────────
 
-def utc_now():
-    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+def utc_now() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.%f")[:-3] + "Z"
 
-def short_id(prefix=""):
+def short_id(prefix: str = "") -> str:
     return prefix + uuid.uuid4().hex[:8]
 
 
-# ─────────────────────────────────────────────────────────────
-# CSV WRITER (thread-safe)
-# ─────────────────────────────────────────────────────────────
+# ── CSV writer ─────────────────────────────────────────────────────────────────
 
 class CSVLogger:
     SCHEMAS = {
         "fact_missions": [
-            "mission_id","robot_id","site_id","operator_id",
-            "start_ts","end_ts","duration_s","outcome","failure_reason",
-            "target_description","target_type","command_language",
-            "retry_count","total_states","inference_count",
-            "safety_event_count","shift",
+            "mission_id", "robot_id", "site_id", "operator_id",
+            "start_ts", "end_ts", "duration_s", "outcome", "failure_reason",
+            "target_description", "target_type", "command_language",
+            "retry_count", "total_states", "inference_count",
+            "safety_event_count", "shift",
         ],
         "fact_mission_events": [
-            "event_id","mission_id","robot_id","site_id",
-            "timestamp","category","event_type","severity","duration_s","payload_json",
+            "event_id", "mission_id", "robot_id", "site_id",
+            "timestamp", "category", "event_type", "severity",
+            "duration_s", "payload_json",
         ],
         "fact_safety_events": [
-            "event_id","mission_id","robot_id","site_id",
-            "timestamp","event_type","severity","distance_m","source","duration_s","resolved",
+            "event_id", "mission_id", "robot_id", "site_id",
+            "timestamp", "event_type", "severity",
+            "distance_m", "source", "duration_s", "resolved",
         ],
         "fact_inference_events": [
-            "event_id","mission_id","robot_id","timestamp",
-            "duration_ms","target_found","confidence","retry_number",
-            "gpu_temp_c","gpu_memory_mb","outcome",
+            "event_id", "mission_id", "robot_id", "timestamp",
+            "duration_ms", "target_found", "confidence",
+            "retry_number", "gpu_temp_c", "gpu_memory_mb", "outcome",
         ],
     }
 
-    def __init__(self, log_dir):
+    def __init__(self, log_dir: str):
         os.makedirs(log_dir, exist_ok=True)
         self.log_dir = log_dir
-        self._lock   = threading.Lock()
-        self._buffers = {table: [] for table in self.SCHEMAS}
-        self._writers = {}
-        self._files   = {}
+        self._lock = threading.Lock()
+        self._buffers = {t: [] for t in self.SCHEMAS}
+        self._writers: dict = {}
+        self._files: dict = {}
         self._init_files()
 
     def _init_files(self):
@@ -88,10 +94,10 @@ class CSVLogger:
             w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
             if write_header:
                 w.writeheader()
-            self._files[table]   = f
+            self._files[table] = f
             self._writers[table] = w
 
-    def append(self, table, row):
+    def append(self, table: str, row: dict):
         with self._lock:
             self._buffers[table].append(row)
 
@@ -109,253 +115,267 @@ class CSVLogger:
             f.close()
 
 
-# ─────────────────────────────────────────────────────────────
-# MISSION STATE TRACKER
-# ─────────────────────────────────────────────────────────────
+# ── In-flight mission state ────────────────────────────────────────────────────
 
 class MissionTracker:
-    """Tracks in-flight mission state to correlate events."""
-
     def __init__(self):
-        self.current_mission_id = None
-        self.start_ts           = None
-        self.start_epoch        = None
-        self.retry_count        = 0
-        self.safety_count       = 0
-        self.inference_count    = 0
-        self.total_states       = 0
-        self.last_command       = ""
-        self.target_type        = "unknown"
-        self.command_language   = "vi"
+        self.mission_id:      str   = ""
+        self.start_ts:        str   = ""
+        self.start_epoch:     float = 0.0
+        self.safety_count:    int   = 0
+        self.inference_count: int   = 0
+        self.total_states:    int   = 0
+        self.last_command:    str   = ""
 
-    def start(self, command_text, target_type="unknown", language="vi"):
-        self.current_mission_id = short_id("msn_")
-        self.start_ts           = utc_now()
-        self.start_epoch        = time.time()
-        self.retry_count        = 0
-        self.safety_count       = 0
-        self.inference_count    = 0
-        self.total_states       = 0
-        self.last_command       = command_text
-        self.target_type        = target_type
-        self.command_language   = language
-        return self.current_mission_id
+    def start(self, mission_id: str, command: str):
+        self.mission_id      = mission_id
+        self.start_ts        = utc_now()
+        self.start_epoch     = time.time()
+        self.safety_count    = 0
+        self.inference_count = 0
+        self.total_states    = 0
+        self.last_command    = command
 
-    def end(self, outcome, failure_reason=""):
-        duration_s = round(time.time() - self.start_epoch, 1) if self.start_epoch else None
-        return {
-            "mission_id":        self.current_mission_id,
-            "start_ts":          self.start_ts,
-            "end_ts":            utc_now(),
-            "duration_s":        duration_s,
-            "outcome":           outcome,
-            "failure_reason":    failure_reason,
-            "target_description": self.last_command,
-            "target_type":       self.target_type,
-            "command_language":  self.command_language,
-            "retry_count":       self.retry_count,
-            "total_states":      self.total_states,
-            "inference_count":   self.inference_count,
-            "safety_event_count": self.safety_count,
-        }
+    def active(self) -> bool:
+        return bool(self.mission_id)
+
+    @staticmethod
+    def _shift() -> str:
+        h = datetime.now().hour
+        if 6 <= h < 14:
+            return "morning"
+        elif 14 <= h < 22:
+            return "afternoon"
+        return "night"
 
 
-# ─────────────────────────────────────────────────────────────
-# LOGGER NODE
-# ─────────────────────────────────────────────────────────────
+# ── ROS 2 node ────────────────────────────────────────────────────────────────
 
 if ROS2_AVAILABLE:
     class MissionLoggerNode(Node):
 
-        TOPICS = {
-            "/mission/lifecycle":  "on_mission_lifecycle",
-            "/planner/state":      "on_planner_state",
-            "/controller/mode":    "on_controller_mode",
-            "/inference/event":    "on_inference_event",
-            "/safety/event":       "on_safety_event",
-            "/operator/event":     "on_operator_event",
-            # Legacy fallback
-            "/behavior_state":     "on_behavior_state_legacy",
-        }
-
         def __init__(self):
             super().__init__("mission_logger_node")
 
-            # Parameters
             self.declare_parameter("log_dir",          os.path.expanduser("~/walle_logs"))
             self.declare_parameter("flush_interval_s", 30)
-            self.declare_parameter("robot_id",         "robot_01")
-            self.declare_parameter("site_id",          "site_warehouse_a")
+            self.declare_parameter("robot_id",         "walle3")
+            self.declare_parameter("site_id",          "default")
 
-            log_dir         = self.get_parameter("log_dir").value
-            flush_interval  = self.get_parameter("flush_interval_s").value
-            self.robot_id   = self.get_parameter("robot_id").value
-            self.site_id    = self.get_parameter("site_id").value
+            log_dir        = self.get_parameter("log_dir").value
+            flush_interval = self.get_parameter("flush_interval_s").value
+            self.robot_id  = self.get_parameter("robot_id").value
+            self.site_id   = self.get_parameter("site_id").value
 
-            self.logger_csv = CSVLogger(log_dir)
-            self.tracker    = MissionTracker()
+            self.csv     = CSVLogger(log_dir)
+            self.tracker = MissionTracker()
 
-            # Subscribe to all analytics topics
-            for topic, callback_name in self.TOPICS.items():
-                self.create_subscription(String, topic, getattr(self, callback_name), 10)
+            # State change deduplication (log only on transition, not every publish)
+            self._last_planner_state:    str = ""
+            self._last_controller_mode:  str = ""
 
-            # Periodic flush timer
+            # Event contract v1.0 subscriptions
+            self.create_subscription(String, "/mission/started",   self._on_mission_started,   10)
+            self.create_subscription(String, "/mission/completed", self._on_mission_completed, 10)
+            self.create_subscription(String, "/planner/state",     self._on_planner_state,     10)
+            self.create_subscription(String, "/controller/mode",   self._on_controller_mode,   10)
+            self.create_subscription(String, "/safety/event",      self._on_safety_event,      10)
+            self.create_subscription(String, "/inference/event",   self._on_inference_event,   10)
+
             self.create_timer(float(flush_interval), self._flush_timer)
-            self.get_logger().info(f"MissionLoggerNode started. log_dir={log_dir}")
+            self.get_logger().info(
+                f"MissionLoggerNode started. log_dir={log_dir} "
+                f"robot={self.robot_id} site={self.site_id}"
+            )
 
-        # ── Lifecycle ──────────────────────────────────────────
+        # ── /mission/started ──────────────────────────────────────────────────
+        # Payload: {mission_id, mission_type, user_command, timestamp,
+        #           robot_id, site_id, schema_version}
 
-        def on_mission_lifecycle(self, msg):
-            event = json.loads(msg.data)
-            ev_type = event.get("event_type")
-
-            if ev_type == "MISSION_START":
-                payload = event.get("payload", {})
-                self.tracker.start(
-                    command_text=payload.get("command_text", ""),
-                    target_type=payload.get("target_type", "unknown"),
-                    language=payload.get("language", "vi"),
-                )
-                self._log_event(event)
-
-            elif ev_type == "MISSION_END":
-                payload = event.get("payload", {})
-                mission_row = self.tracker.end(
-                    outcome=payload.get("outcome", "UNKNOWN"),
-                    failure_reason=payload.get("failure_reason", ""),
-                )
-                mission_row.update({
-                    "robot_id": self.robot_id,
-                    "site_id":  self.site_id,
-                    "operator_id": event.get("operator_id", ""),
-                    "shift":    self._current_shift(),
-                })
-                self.logger_csv.append("fact_missions", mission_row)
-                self._log_event(event)
-
-        # ── Planner / Controller / Operator ────────────────────
-
-        def on_planner_state(self, msg):
-            event = json.loads(msg.data)
-            self.tracker.total_states += 1
-            self._log_event(event)
-
-        def on_controller_mode(self, msg):
-            self._log_event(json.loads(msg.data))
-
-        def on_operator_event(self, msg):
-            event = json.loads(msg.data)
-            if event.get("event_type") == "COMMAND_RECEIVED":
-                payload = event.get("payload", {})
-                self.tracker.start(
-                    command_text=payload.get("raw_text", ""),
-                    language=payload.get("language", "vi"),
-                )
-            self._log_event(event)
-
-        # ── Inference ──────────────────────────────────────────
-
-        def on_inference_event(self, msg):
-            event = json.loads(msg.data)
-            if event.get("event_type") == "INFERENCE_END":
-                self.tracker.inference_count += 1
-                payload = event.get("payload", {})
-                self.logger_csv.append("fact_inference_events", {
-                    "event_id":      short_id("evt_"),
-                    "mission_id":    self.tracker.current_mission_id,
-                    "robot_id":      self.robot_id,
-                    "timestamp":     event.get("timestamp", utc_now()),
-                    "duration_ms":   payload.get("duration_ms", 0),
-                    "target_found":  1 if payload.get("target_found") else 0,
-                    "confidence":    payload.get("confidence", 0.0),
-                    "retry_number":  self.tracker.inference_count - 1,
-                    "gpu_temp_c":    payload.get("gpu_temp_c"),
-                    "gpu_memory_mb": payload.get("gpu_memory_mb"),
-                    "outcome":       payload.get("outcome", "SUCCESS"),
-                })
-
-        # ── Safety ─────────────────────────────────────────────
-
-        def on_safety_event(self, msg):
-            event = json.loads(msg.data)
-            self.tracker.safety_count += 1
-            payload = event.get("payload", {})
-            self.logger_csv.append("fact_safety_events", {
-                "event_id":   short_id("evt_"),
-                "mission_id": self.tracker.current_mission_id,
-                "robot_id":   self.robot_id,
-                "site_id":    self.site_id,
-                "timestamp":  event.get("timestamp", utc_now()),
-                "event_type": event.get("event_type"),
-                "severity":   event.get("severity", "INFO"),
-                "distance_m": payload.get("distance_m"),
-                "source":     payload.get("source", "unknown"),
-                "duration_s": payload.get("duration_s", 0),
-                "resolved":   1,
-            })
-
-        # ── Legacy fallback ────────────────────────────────────
-
-        def on_behavior_state_legacy(self, msg):
-            """Parse the legacy /behavior_state topic (best-effort classification)."""
-            state = msg.data.strip()
-            PLANNER_STATES   = {"IDLE","PLANNING","SEARCHING","APPROACHING","CONFIRMING","COMPLETED"}
-            CONTROLLER_MODES = {"VLM_TASK","CAM_AVOID","ATTENTION","CURIOUS"}
-            if state in PLANNER_STATES:
-                cat, ev = "PLANNER_STATE",  f"STATE_{state}"
-            elif state in CONTROLLER_MODES:
-                cat, ev = "CONTROLLER_MODE", f"MODE_{state}"
-            else:
-                cat, ev = "UNKNOWN", state
-
-            self.logger_csv.append("fact_mission_events", {
+        def _on_mission_started(self, msg: String):
+            try:
+                ev = json.loads(msg.data)
+            except json.JSONDecodeError:
+                return
+            mission_id = ev.get("mission_id", short_id("msn_"))
+            command    = ev.get("user_command", "")
+            self.tracker.start(mission_id, command)
+            self.csv.append("fact_mission_events", {
                 "event_id":    short_id("evt_"),
-                "mission_id":  self.tracker.current_mission_id,
+                "mission_id":  mission_id,
                 "robot_id":    self.robot_id,
                 "site_id":     self.site_id,
                 "timestamp":   utc_now(),
-                "category":    cat,
-                "event_type":  ev,
+                "category":    "MISSION_LIFECYCLE",
+                "event_type":  "MISSION_START",
                 "severity":    "INFO",
                 "duration_s":  None,
-                "payload_json": '{"source":"legacy_behavior_state"}',
+                "payload_json": json.dumps({"user_command": command}),
             })
+            self.get_logger().info(f"[LOGGER] Mission started: {mission_id} cmd={command!r}")
 
-        # ── Internal ───────────────────────────────────────────
+        # ── /mission/completed ────────────────────────────────────────────────
+        # Payload: {mission_id, success, duration_s, intervention_count, reason}
 
-        def _log_event(self, event):
-            self.logger_csv.append("fact_mission_events", {
-                "event_id":    event.get("event_id", short_id("evt_")),
-                "mission_id":  event.get("mission_id", self.tracker.current_mission_id),
+        def _on_mission_completed(self, msg: String):
+            try:
+                ev = json.loads(msg.data)
+            except json.JSONDecodeError:
+                return
+            if not self.tracker.active():
+                return
+
+            success  = ev.get("success", False)
+            outcome  = "SUCCESS" if success else "FAILED"
+            reason   = ev.get("reason", "")
+            duration = ev.get("duration_s", round(time.time() - self.tracker.start_epoch, 1))
+
+            self.csv.append("fact_missions", {
+                "mission_id":         self.tracker.mission_id,
+                "robot_id":           self.robot_id,
+                "site_id":            self.site_id,
+                "operator_id":        "",
+                "start_ts":           self.tracker.start_ts,
+                "end_ts":             utc_now(),
+                "duration_s":         duration,
+                "outcome":            outcome,
+                "failure_reason":     reason if not success else "",
+                "target_description": self.tracker.last_command,
+                "target_type":        "object",
+                "command_language":   "en",
+                "retry_count":        ev.get("intervention_count", self.tracker.safety_count),
+                "total_states":       self.tracker.total_states,
+                "inference_count":    self.tracker.inference_count,
+                "safety_event_count": self.tracker.safety_count,
+                "shift":              MissionTracker._shift(),
+            })
+            self.csv.append("fact_mission_events", {
+                "event_id":    short_id("evt_"),
+                "mission_id":  self.tracker.mission_id,
                 "robot_id":    self.robot_id,
                 "site_id":     self.site_id,
-                "timestamp":   event.get("timestamp", utc_now()),
-                "category":    event.get("category", "UNKNOWN"),
-                "event_type":  event.get("event_type", "UNKNOWN"),
-                "severity":    event.get("severity", "INFO"),
-                "duration_s":  event.get("duration_s"),
-                "payload_json": json.dumps(event.get("payload", {})),
+                "timestamp":   utc_now(),
+                "category":    "MISSION_LIFECYCLE",
+                "event_type":  "MISSION_END",
+                "severity":    "INFO",
+                "duration_s":  duration,
+                "payload_json": json.dumps({"outcome": outcome, "reason": reason}),
+            })
+            self.get_logger().info(
+                f"[LOGGER] Mission completed: {self.tracker.mission_id} "
+                f"outcome={outcome} duration={duration}s"
+            )
+            self.tracker.mission_id = ""
+
+        # ── /planner/state (plain string) ─────────────────────────────────────
+        # Log only on state transition to avoid flooding at 50 Hz.
+
+        def _on_planner_state(self, msg: String):
+            state = msg.data.strip()
+            if not state or not self.tracker.active():
+                return
+            if state == self._last_planner_state:
+                return
+            self._last_planner_state = state
+            self.tracker.total_states += 1
+            self.csv.append("fact_mission_events", {
+                "event_id":    short_id("evt_"),
+                "mission_id":  self.tracker.mission_id,
+                "robot_id":    self.robot_id,
+                "site_id":     self.site_id,
+                "timestamp":   utc_now(),
+                "category":    "PLANNER_STATE",
+                "event_type":  f"STATE_{state}",
+                "severity":    "INFO",
+                "duration_s":  None,
+                "payload_json": "{}",
             })
 
-        def _current_shift(self):
-            hour = datetime.now().hour
-            if   6 <= hour < 14:  return "morning"
-            elif 14 <= hour < 22: return "afternoon"
-            else:                 return "night"
+        # ── /controller/mode (plain string) ───────────────────────────────────
+        # Log only on mode transition to avoid flooding at 10 Hz.
+
+        def _on_controller_mode(self, msg: String):
+            mode = msg.data.strip()
+            if not mode or not self.tracker.active():
+                return
+            if mode == self._last_controller_mode:
+                return
+            self._last_controller_mode = mode
+            severity = "HIGH" if mode == "EMERGENCY_STOP" else "INFO"
+            self.csv.append("fact_mission_events", {
+                "event_id":    short_id("evt_"),
+                "mission_id":  self.tracker.mission_id,
+                "robot_id":    self.robot_id,
+                "site_id":     self.site_id,
+                "timestamp":   utc_now(),
+                "category":    "CONTROLLER_MODE",
+                "event_type":  f"MODE_{mode}",
+                "severity":    severity,
+                "duration_s":  None,
+                "payload_json": "{}",
+            })
+
+        # ── /safety/event ─────────────────────────────────────────────────────
+        # Payload: {event_type, severity, timestamp}
+
+        def _on_safety_event(self, msg: String):
+            try:
+                ev = json.loads(msg.data)
+            except json.JSONDecodeError:
+                return
+            self.tracker.safety_count += 1
+            self.csv.append("fact_safety_events", {
+                "event_id":   short_id("evt_"),
+                "mission_id": self.tracker.mission_id,
+                "robot_id":   self.robot_id,
+                "site_id":    self.site_id,
+                "timestamp":  utc_now(),
+                "event_type": ev.get("event_type", "unknown"),
+                "severity":   ev.get("severity", "INFO"),
+                "distance_m": None,
+                "source":     "lidar" if ev.get("event_type") == "collision_risk" else "odometry",
+                "duration_s": None,
+                "resolved":   1,
+            })
+
+        # ── /inference/event ──────────────────────────────────────────────────
+        # Payload: {model, latency_ms, input_tokens, output_valid, confidence}
+
+        def _on_inference_event(self, msg: String):
+            try:
+                ev = json.loads(msg.data)
+            except json.JSONDecodeError:
+                return
+            self.tracker.inference_count += 1
+            output_valid = ev.get("output_valid", True)
+            self.csv.append("fact_inference_events", {
+                "event_id":      short_id("evt_"),
+                "mission_id":    self.tracker.mission_id,
+                "robot_id":      self.robot_id,
+                "timestamp":     utc_now(),
+                "duration_ms":   ev.get("latency_ms", 0),
+                "target_found":  1 if ev.get("target_found") else 0,
+                "confidence":    ev.get("confidence", 0.0),
+                "retry_number":  self.tracker.inference_count - 1,
+                "gpu_temp_c":    None,
+                "gpu_memory_mb": None,
+                "outcome":       "SUCCESS" if output_valid else "PARSE_ERROR",
+            })
+
+        # ── Internal ──────────────────────────────────────────────────────────
 
         def _flush_timer(self):
-            self.logger_csv.flush()
+            self.csv.flush()
             self.get_logger().debug("CSV flushed.")
 
         def destroy_node(self):
-            self.logger_csv.close()
+            self.csv.close()
             super().destroy_node()
 
 
 def main(args=None):
     if not ROS2_AVAILABLE:
-        print("rclpy not available. This node requires ROS 2 to run.")
-        print("For offline testing, use: python analysis/generate_synthetic_data.py")
+        print("rclpy not available. This node requires ROS 2.")
         return
     rclpy.init(args=args)
     node = MissionLoggerNode()
